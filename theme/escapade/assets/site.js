@@ -31,6 +31,7 @@
   function save(v) {
     document.cookie = 'vr_consent=' + v + '; max-age=' + (60 * 60 * 24 * 182) + '; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
     if (typeof window.gtag === 'function') { window.gtag('consent', 'update', {analytics_storage: v}); }
+    if (v === 'granted' && window.vrLoadGa) { window.vrLoadGa(); }
     if (box) { box.hidden = true; }
   }
   if (box) {

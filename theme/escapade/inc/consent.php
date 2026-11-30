@@ -31,6 +31,21 @@ gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', a
     if (m && m[1] === 'granted') { gtag('consent', 'update', {analytics_storage: 'granted'}); }
   } catch (e) {}
 })();
+<?php if ( vr_config( 'analytics_id' ) ) : ?>
+// GA4 : rien n'est demandé à Google avant l'accord.
+window.vrLoadGa = function () {
+  if (window.vrGaLoaded) { return; }
+  window.vrGaLoaded = true;
+  var id = <?php echo wp_json_encode( vr_config( 'analytics_id' ) ); ?>, s = document.createElement('script');
+  gtag('consent', 'update', {analytics_storage: 'granted'});
+  gtag('js', new Date());
+  gtag('config', id);
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(s);
+};
+if (/(?:^|; )vr_consent=granted/.test(document.cookie)) { window.vrLoadGa(); }
+<?php endif; ?>
 </script>
 		<?php
 	},

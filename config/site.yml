@@ -80,12 +80,15 @@ footer_nav:
   - { label: À propos, url: /a-propos/ }
   - { label: Contact, url: /contact/ }
   - { label: Mentions légales, url: /mentions-legales/ }
+  - { label: Confidentialité, url: /politique-de-confidentialite/ }
 
 footer:
   about: "Un guide indépendant pour préparer ses voyages : les grands classiques qui valent vraiment le coup, et les coins que les autres manquent."
   legal: "Les prix, horaires et formalités évoluent : vérifiez-les auprès des sources officielles avant de partir."
 
-analytics: false
+analytics: true
+# Propriété GA4 chargée par le thème après accord. Ne pas activer aussi Analytics dans Site Kit (double comptage).
+analytics_id: G-9T51H9ZYM4
 
 urgence_categories: []
 urgence:
