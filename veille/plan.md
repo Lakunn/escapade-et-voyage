@@ -4,11 +4,11 @@ Un sujet entre dans le plan quand au moins deux sources en parlent, ou une sourc
 
 | Sujet | Score | Sources | Signal | Type | Contenu existant | Rapport |
 | --- | --- | --- | --- | --- | --- | --- |
-| Séjour long à l’étranger -Programme Vacances-Travail en Australie : les règles c | 3.0 | 1 | – | annonce | – | [2026-11-23](2026-11-23.md) |
-| Passeport et carte d'identité : les délais de renouvellement évoluent, voici com | 1.7 | 1 | en hausse | debat | /eta-royaume-uni/, /voyager-avec-son-chien-en-europe/ | [2026-11-23](2026-11-23.md) |
-| Vols retardés vers les DROM : jusqu’à 400 € d’indemnisation, contre 600 € sur le | 1.7 | 1 | – | debat | /indemnisation-retard-avion/ | [2026-11-23](2026-11-23.md) |
-| Les voyageurs mis en garde contre les arnaques à l'approche du lancement de l'ET | 1.7 | 1 | – | debat | – | [2026-11-23](2026-11-23.md) |
-| Passeport nouveautés - Le Devoir | 1.3 | 1 | – | debat | – | [2026-11-23](2026-11-23.md) |
-| Quelles sont les dates des prochaines grèves ? SNCF, RATP, avions et transports  | 1.0 | 1 | – | debat | – | [2026-11-23](2026-11-23.md) |
-| Les policiers de l’aéroport de Charleroi dénoncent un manque d’effectifs : trois | 1.0 | 1 | – | debat | – | [2026-11-23](2026-11-23.md) |
-| Grève ce mardi : TGV normaux, mais RER D, lignes J et N perturbés - Sortir à Par | 1.0 | 1 | – | debat | – | [2026-11-23](2026-11-23.md) |
+| Grève, transports, écoles… A quoi faut-il s’attendre ce mardi 1er décembre ? - L | 6.0 | 3 | en hausse | debat | /indemnisation-retard-avion/, /eta-royaume-uni/, /voyager-avec-son-chien-en-europe/ | [2026-11-30](2026-11-30.md) |
+| Migration transparency data | 3.9 | 1 | écart FR | etude | – | [2026-11-30](2026-11-30.md) |
+| DÉCLARATION DE PERTE de carte nationale d’identité de passeport - Service Public | 3.0 | 1 | – | annonce | /eta-royaume-uni/ | [2026-11-30](2026-11-30.md) |
+| Inde - Sécurité | France Diplomatie - Ministère de l'Europe et des Affaires étra | 3.0 | 1 | – | annonce | – | [2026-11-30](2026-11-30.md) |
+| Groupe ADP : Roissy et Orly sous la menace d’une grève pour les départs de Noël  | 2.0 | 1 | – | debat | – | [2026-11-30](2026-11-30.md) |
+| Passeport nouveautés - Le Devoir | 1.3 | 1 | – | debat | – | [2026-11-30](2026-11-30.md) |
+| Students on Long-Stay Visas Wrongly Logged as Tourists in EES, Madrid University | 1.3 | 1 | écart FR | debat | – | [2026-11-30](2026-11-30.md) |
+| EES : les associations réclament des contrôles aux frontières plus souples - Buc | 1.0 | 1 | – | debat | – | [2026-11-30](2026-11-30.md) |
