@@ -1,340 +1,174 @@
-# Carte des mots-clés, générée par scripts/keyword_map.py le 2026-11-18. Ne pas éditer à la main :
+# Carte des mots-clés, générée par scripts/keyword_map.py le 2026-12-02. Ne pas éditer à la main :
 # volumes manuels dans config/volumes.yml, graines et règles dans config/keyword_seeds.yml.
-genere_le: '2026-11-18'
+genere_le: '2026-12-02'
 sources_volumes:
-  Keyword Surfer: 27
-  indice Suggest: 4
+  Keyword Surfer: 19
+  indice Suggest: 10
 calendrier:
-- date: '2026-12-01'
+- date: '2026-12-08'
   requete: où partir en février au soleil
   volume: 14800
   rubrique: destinations
-- date: '2026-12-04'
+- date: '2026-12-11'
   requete: road trip Écosse
   volume: 2900
   rubrique: destinations
-- date: '2026-12-08'
-  requete: week-end en amoureux en Bretagne
-  volume: 4400
-  rubrique: destinations
-- date: '2026-12-11'
-  requete: quand partir à la Réunion
-  volume: 8100
-  rubrique: destinations
 - date: '2026-12-15'
-  requete: Japon hors des sentiers battus
-  volume: 210
-  rubrique: hors-des-sentiers-battus
+  requete: voyage en famille pas cher
+  volume: null
+  rubrique: destinations
 - date: '2026-12-18'
-  requete: voyage en famille en Thaïlande
-  volume: 1600
-  rubrique: destinations
-- date: '2026-12-22'
-  requete: où partir en mars
-  volume: 8100
-  rubrique: destinations
-- date: '2026-12-25'
-  requete: pays les plus chauds du monde
-  volume: 1900
-  rubrique: destinations
-- date: '2026-12-29'
-  requete: road trip Italie
-  volume: 480
-  rubrique: destinations
-- date: '2027-01-01'
   requete: quand partir au Japon
   volume: 6600
   rubrique: destinations
-- date: '2027-01-05'
-  requete: sites les plus visités en France
-  volume: 720
+- date: '2026-12-22'
+  requete: Japon hors des sentiers battus
+  volume: 210
+  rubrique: hors-des-sentiers-battus
+- date: '2026-12-25'
+  requete: où partir en mars
+  volume: 8100
   rubrique: destinations
-- date: '2027-01-08'
+- date: '2026-12-29'
   requete: vacances pas cher en France
   volume: 2900
   rubrique: voyager-malin
+- date: '2027-01-01'
+  requete: voyage en famille en Thaïlande
+  volume: 1600
+  rubrique: destinations
+- date: '2027-01-05'
+  requete: quand partir en Thaïlande
+  volume: 14800
+  rubrique: destinations
+- date: '2027-01-08'
+  requete: road trip Italie
+  volume: 480
+  rubrique: destinations
 - date: '2027-01-12'
+  requete: sites les plus visités en France
+  volume: 720
+  rubrique: destinations
+- date: '2027-01-15'
   requete: quand partir à l'île Maurice
   volume: 12100
   rubrique: destinations
-- date: '2027-01-15'
-  requete: plus beaux endroits de France
-  volume: 880
-  rubrique: destinations
 - date: '2027-01-19'
-  requete: road trip Bretagne
-  volume: 260
+  requete: plus beaux endroits du monde
+  volume: 720
   rubrique: destinations
 - date: '2027-01-22'
   requete: où partir en avril
   volume: 12100
   rubrique: destinations
 - date: '2027-01-26'
-  requete: plus beaux endroits du monde
-  volume: 720
-  rubrique: destinations
+  requete: vacances pas cher avril
+  volume: null
+  rubrique: voyager-malin
 - date: '2027-01-29'
   requete: voyage entre amis
   volume: 260
   rubrique: destinations
 - date: '2027-02-02'
-  requete: quand partir en Thaïlande
-  volume: 14800
+  requete: quand partir au Vietnam
+  volume: 9900
   rubrique: destinations
 - date: '2027-02-05'
-  requete: quand partir en Écosse
-  volume: 1300
+  requete: road trip texas
+  volume: null
+  rubrique: destinations
+- date: '2027-02-09'
+  requete: week end amoureux
+  volume: null
+  rubrique: destinations
+- date: '2027-02-12'
+  requete: quand visiter islande
+  volume: null
   rubrique: destinations
 articles:
-- cle: quand partir reunion
-  requete: quand partir à la Réunion
-  rubrique: destinations
-  volume: 8100
-  volume_source: Keyword Surfer
-  demande: 2.3
-  faisabilite: 0.52
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - chateau-dravert.com
-  - splendia.com
-  - whentotravel.com
-  secondaires:
-  - quand partir pas cher a la reunion
-  - quand partir ile de la réunion
-  - quand partir reunion maurice
-  variantes:
-    quand partir à l'île de la Réunion: 480
-  questions:
-  - Quand fait-il partir à La Réunion ?
-  - Quelle est la meilleure saison pour partir à La Réunion ?
-  - Quel budget pour 15 jours à La Réunion ?
-  - Est-il possible de visiter La Réunion en mars ?
-  associees: []
-  statut: idee
-  slug: null
-  score: 6.38
-  focus: true
-  date_prevue: '2026-12-11'
 - cle: quand visiter japon
   requete: quand partir au Japon
   rubrique: destinations
   volume: 6600
   volume_source: Keyword Surfer
-  demande: 2.9
-  faisabilite: 0.38
+  demande: 3.1
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - shantitravel.com
-  - kanpai.fr
-  - petitfute.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires: []
   variantes:
     quand aller au Japon: 1900
     climat Japon: 1600
     quand visiter le Japon: 480
-  questions:
-  - Quel budget prévoir pour 15 jours au Japon ?
-  - Quel temps fait-il au Japon en mai ?
-  - Quel temps fait-il au Japon en octobre ?
-  - Quelle est la saison des pluies au Japon ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 4.61
+  score: 6.06
   focus: true
-  date_prevue: '2027-01-01'
-- cle: voyage en avril en famille
-  requete: où partir en avril
-  rubrique: destinations
-  volume: 12100
-  volume_source: Keyword Surfer
-  demande: 3.1
-  faisabilite: 0.49
-  saison:
-  - 4
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - youtube.com
-  - splendia.com
-  - blogs4travellers.fr
-  secondaires:
-  - quel voyage en famille en avril
-  variantes:
-    où partir en avril au soleil: 8100
-    pays chaud pas cher en avril: 1900
-    où partir en avril en famille: 1300
-    où partir en avril pas cher: 590
-  questions:
-  - Où partir en avril pour une semaine ?
-  - Quelles sont les plus belles destinations pour voyager en famille ?
-  - Où partir pour 500 euros tout compris ?
-  - Où fait-il chaud en France en avril ?
-  associees: []
-  statut: idee
-  slug: null
-  score: 4.31
-  date_prevue: '2027-01-22'
-- cle: quand partir ile maurice
-  requete: quand partir à l'île Maurice
-  rubrique: destinations
-  volume: 12100
-  volume_source: Keyword Surfer
-  demande: 2.3
-  faisabilite: 0.49
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - voyage-ile-maurice.info
-  - facebook.com
-  - mairie72.fr
-  secondaires: []
-  variantes: {}
-  questions:
-  - Est-ce que ça vaut le coup d'aller à l'Île Maurice ?
-  - Quel temps fait-il à l'Île Maurice en octobre ?
-  - Il fait beau à l'Île Maurice en août ?
-  - Quel est le mois le moins cher pour aller à l'Île Maurice ?
-  associees: []
-  statut: idee
-  slug: null
-  score: 4.08
-  date_prevue: '2027-01-12'
+  date_prevue: '2026-12-18'
 - cle: road trip ecosse
   requete: road trip Écosse
   rubrique: destinations
   volume: 2900
   volume_source: Keyword Surfer
-  demande: 2.3
-  faisabilite: 0.38
+  demande: 2.9
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - frequencevoyage.fr
-  - routard.com
-  - instagram.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - road trip ecosse 7 jours
   - road trip ecosse 10 jours
   - road trip ecosse quand partir
-  - road trip ecosse en janvier
-  - road trip ecosse en octobre
   - road trip ecosse 15 jours
+  - road trip ecosse en janvier
+  - road trip ecosse février
+  - road trip ecosse en octobre
+  - road trip highlands ecosse
   - road trip ecosse combien de jours
   - road trip ecosse 5 jours
-  - road trip highlands ecosse
-  - road trip ecosse 4 jours
   variantes:
     road trip Écosse 10 jours: 320
     road trip Écosse 15 jours: 320
     road trip Écosse 7 jours: 110
-  questions:
-  - Quelle est la plus belle partie de l'Écosse ?
-  - Où puis-je trouver une carte détaillée de l'Écosse ?
-  - Est-ce que l'Écosse est chère ?
-  - Comment aller en Écosse depuis la France ?
-  associees:
-  - Écosse carte touristique
-  - Carte Écosse détaillée
-  - Carte Écosse Highlands
-  - Carte road trip Écosse
-  - Carte Ecosse PDF
-  - Carte Écosse avec villes
-  - Écosse carte Europe
-  - Carte Écosse à imprimer
+  questions: []
+  associees: []
   statut: idee
   slug: null
-  score: 3.71
+  score: 4.9
   focus: true
-  date_prevue: '2026-12-04'
-- cle: quand partir thailande
-  requete: quand partir en Thaïlande
-  rubrique: destinations
-  volume: 14800
-  volume_source: Keyword Surfer
-  demande: 3.4
-  faisabilite: 0.41
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - partir.com
-  - routes-de-thailande.com
-  - lonelyplanet.fr
-  secondaires:
-  - quand partir en thailande septembre
-  - quand partir en thailande juillet
-  - quand partir en thailande janvier
-  - quand partir en thailande octobre
-  - quand partir en thaïlande pas cher
-  - quand partir en thailande en novembre
-  - quand partir en thailande chiang mai
-  variantes:
-    saison des pluies Thaïlande: 6600
-    quand partir en Thaïlande pas cher: 390
-  questions:
-  - Quelle est la période la mieux pour aller en Thaïlande ?
-  - Quel mois ne pas partir en Thaïlande ?
-  - Quel est le mois de pluie en Thaïlande ?
-  - Quel est le mois le moins cher pour aller en Thaïlande ?
-  associees:
-  - Quand partir en Thaïlande pas cher
-  - Quand partir en Thaïlande Bangkok
-  - Quand partir en Thaïlande Koh Samui
-  - Quand partir Thaïlande Phuket
-  - Quelle saison en Thaïlande en ce moment
-  - Quand partir en Thaïlande du Sud
-  - Thaïlande saison des pluies
-  - Quand partir Thaïlande nord
-  statut: idee
-  slug: null
-  score: 3.66
-  date_prevue: '2027-02-02'
+  date_prevue: '2026-12-11'
 - cle: partir en février au soleil
   requete: où partir en février au soleil
   rubrique: destinations
   volume: 14800
   volume_source: Keyword Surfer
-  demande: 10.6
-  faisabilite: 0.4
+  demande: 11.2
+  faisabilite: 0.5
   saison:
   - 1
   - 2
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - evasion-33.fr
-  - dernier-voyage.com
-  - europ-assistance.fr
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - voyage en février
   - quand partir en janvier fevrier
   - quand partir en fevrier au soleil
-  - où partir en février pour avoir du soleil et de la chaleur
   - ou partir en famille en février au soleil
-  - ou partir janvier fevrier au soleil
-  - ou partir en février au soleil en europe
   - où partir en février mars au soleil
+  - où partir en février pour avoir du soleil et de la chaleur
+  - ou partir janvier fevrier au soleil
   variantes:
     où partir en février au soleil pas cher: 2900
     où partir en février en europe: 1900
@@ -342,69 +176,104 @@ articles:
     vacances soleil février: 1300
     où partir en février au soleil en famille: 1000
     pays chaud en février europe: 880
-  questions:
-  - Où aller en février au soleil pas loin ?
-  - Où passer l'hiver au chaud sans se ruiner ?
-  - Où se baigner en février dans le monde ?
-  - Où partir en janvier et février ?
-  - Où aller pendant les vacances de février ?
-  - Quelles sont les dates des vacances de février ?
-  - Quel est le pays le plus chaud en février ?
-  - Où fait-il le plus chaud en Europe en janvier ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 3.61
-  date_prevue: '2026-12-01'
-- cle: quand visiter ecosse
-  requete: quand partir en Écosse
+  score: 4.51
+  date_prevue: '2026-12-08'
+- cle: quand partir thailande
+  requete: quand partir en Thaïlande
   rubrique: destinations
-  volume: 1300
+  volume: 14800
   volume_source: Keyword Surfer
-  demande: 2.4
-  faisabilite: 0.4
+  demande: 3.4
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - yohomobile.com
-  - es.pinterest.com
-  - hikersbay.com
-  secondaires: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - quand partir en thailande septembre
+  - quand partir en thailande avril
+  - quand partir en thailande juillet
+  - quand partir en thailande octobre
+  - quand partir en thaïlande pas cher
+  - quand partir en thailande chiang mai
+  - quand partir en thailande en novembre
   variantes:
-    midges Écosse: 2400
-    quand aller en Écosse: 320
-    quand visiter l'Écosse: 90
-  questions:
-  - Quel temps fait-il en Écosse en avril ?
-  - Quel budget pour 15 jours en Écosse ?
-  - Quels sont les avis sur l'Écosse en décembre ?
-  - Où aller en Écosse pour la première fois ?
+    saison des pluies Thaïlande: 6600
+    quand partir en Thaïlande pas cher: 390
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 3.55
-  focus: true
-  date_prevue: '2027-02-05'
+  score: 4.47
+  date_prevue: '2027-01-05'
+- cle: voyage en avril en famille
+  requete: où partir en avril
+  rubrique: destinations
+  volume: 12100
+  volume_source: Keyword Surfer
+  demande: 3.4
+  faisabilite: 0.5
+  saison:
+  - 4
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - quel voyage en famille en avril
+  variantes:
+    où partir en avril au soleil: 8100
+    pays chaud pas cher en avril: 1900
+    où partir en avril en famille: 1300
+    où partir en avril pas cher: 590
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 4.4
+  date_prevue: '2027-01-22'
+- cle: quand partir ile maurice
+  requete: quand partir à l'île Maurice
+  rubrique: destinations
+  volume: 12100
+  volume_source: Keyword Surfer
+  demande: 2.3
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires: []
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 4.17
+  date_prevue: '2027-01-15'
 - cle: voyage en mars
   requete: où partir en mars
   rubrique: destinations
   volume: 8100
   volume_source: Keyword Surfer
-  demande: 5.5
-  faisabilite: 0.4
+  demande: 5.1
+  faisabilite: 0.5
   saison:
   - 3
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 1
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - voyages.leclerc
-  - partir.com
-  - lonelyplanet.fr
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - où partir mars
   - voyage en mars pas cher
@@ -413,359 +282,168 @@ articles:
   - voyage en mars au soleil
   - voyage en mars au soleil pas cher
   - voyage en mars ou aller
-  - quand voyage sur mars
-  - voyage en mars tout compris pas cher
   - voyage en mars avril
-  - voyage en mars europe
+  - quand voyage sur mars
+  - voyage en mars quelle destination
+  - voyage en mars tout compris pas cher
   variantes:
     où partir en mars au soleil: 3600
     où partir en mars au soleil pas cher: 1600
     vacances en mars: 1300
     voyage en mars: 880
     voyage en mars au soleil: 390
-  questions:
-  - Où aller pas cher en Mars ?
-  - Où aller en Mars en Europe où il fait chaud ?
-  - Où fait-il 25 degrés en Mars ?
-  - Où partir en Mars et avril au chaud ?
-  - Où partir fin mars en Europe ?
-  - Où passer l'hiver au chaud sans se ruiner ?
-  - Où partir ?
-  - Où aller à la fin mars ?
-  associees:
-  - Voyage en mars au soleil
-  - Voyage en mars 2027
-  - Ou partir en mars au soleil pas cher
-  - Ou partir en mars Europe
-  - Ou partir en mars 1 semaine
-  - Ou partir en mars 2026 au soleil
-  - Ou partir en mars au soleil 1 semaine
-  - Ou partir en mars pas cher
+  questions: []
+  associees: []
   statut: idee
   slug: null
-  score: 3.23
-  date_prevue: '2026-12-22'
+  score: 4.04
+  date_prevue: '2026-12-25'
 - cle: quand partir vietnam
   requete: quand partir au Vietnam
   rubrique: destinations
   volume: 9900
   volume_source: Keyword Surfer
   demande: 4.3
-  faisabilite: 0.37
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - monnaieblog.wordpress.com
-  - api.asiavivatravel.com
-  - offvisa.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - quand partir nord vietnam
   - quand partir vietnam cambodge
-  - quand partir hanoi vietnam
   - quand partir vietnam sud
   variantes:
     quand partir au nord du Vietnam: 320
     quand partir au Vietnam et au Cambodge: 170
     quand partir au sud du Vietnam: 140
-  questions:
-  - Quel est le climat au Vietnam en avril ?
-  - Quel budget pour 15 jours au Vietnam ?
-  - Quel temps fait-il au Vietnam en septembre ?
-  - Est-il possible de partir au Vietnam en février ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 2.97
-- cle: week end amoureux bretagne
-  requete: week-end en amoureux en Bretagne
-  rubrique: destinations
-  volume: 4400
-  volume_source: Keyword Surfer
-  demande: 3.2
-  faisabilite: 0.43
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - wonderbox.fr
-  - capcadeau.com
-  - passion-d-explorer.fr
-  secondaires:
-  - week end insolite en amoureux bretagne
-  variantes: {}
-  questions:
-  - Quelle est la plus jolie partie de la Bretagne ?
-  - Que peut-on faire en Bretagne ce week-end ?
-  - Quelles sont quelques idées d'activités originales à faire en Bretagne ?
-  - Où puis-je trouver un week-end tout compris en Bretagne ?
-  associees: []
-  statut: idee
-  slug: null
-  score: 2.86
-  date_prevue: '2026-12-08'
+  score: 4.01
+  date_prevue: '2027-02-02'
 - cle: ou partir janvier soleil
   requete: où partir en janvier au soleil
   rubrique: destinations
   volume: 5400
   volume_source: Keyword Surfer
-  demande: 9.2
-  faisabilite: 0.38
+  demande: 9.6
+  faisabilite: 0.5
   saison:
   - 1
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - vacancesconcept.fr
-  - redion.be
-  - nomadiamag.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - vacances pas cher janvier
   - destination janvier
   - quand partir en janvier au soleil
   - ou partir en famille en janvier au soleil
   - où partir en janvier au soleil pas cher
+  - où partir au soleil au mois de janvier
   variantes:
     pays chaud pas cher en janvier: 1900
     où aller au soleil en janvier: 1600
     où partir en janvier en europe: 1000
     où partir en janvier au soleil pas cher: 720
-  questions:
-  - Où partir en janvier 2026 au soleil pas cher ?
-  - Où passer l'hiver au chaud sans se ruiner ?
-  - Où est-il conseillé de voyager en janvier ?
-  - Quelles îles font chaud ?
-  - Où partir en vacances en janvier pour avoir chaud ?
-  - Où partir en voyage avec un petit budget ?
-  - Quel pays où il fait chaud en janvier ?
-  - Où aller se baigner en janvier ?
-  associees:
-  - Ou passer 3 mois d'hiver au soleil
-  - Ou passer 3 mois d'hiver au soleil pas cher
-  - Pays chaud en hiver pas cher
-  - Google flight
-  - TUI
-  - Skyscanner
-  - De quoi passer l hiver au chaud mots fléchés
-  - Voyage Privé
+  questions: []
+  associees: []
   statut: idee
   slug: null
-  score: 2.81
+  score: 3.69
+- cle: voyage en famille pas cher
+  requete: voyage en famille pas cher
+  rubrique: destinations
+  volume: null
+  volume_source: null
+  demande: 13.5
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - voyage en europe en famille
+  - voyage en famille quelle destination
+  - voyage en famille tout compris
+  - voyage en famille quel pays
+  - voyage en europe pas cher en famille
+  - voyage en famille pas cher à l'étranger
+  - voyage en famille pas cher tout compris
+  - voyage en famille en france pas cher
+  - voyage en famille pas cher octobre
+  - voyage en famille pas cher aout
+  - quel voyage en famille pas cher
+  - voyage en famille pas cher ete
+  - voyage en famille destination pas cher
+  - voyage en famille pas cher en juillet
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 3.38
+  date_prevue: '2026-12-15'
 - cle: japon hors des sentiers battu
   requete: Japon hors des sentiers battus
   rubrique: hors-des-sentiers-battus
   volume: 210
   volume_source: Keyword Surfer
   demande: 2.3
-  faisabilite: 0.46
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - shantitravel.com
-  - 1001expeditions.fr
-  - fr.quora.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - itineraire hors des sentiers battus japon
-  - japon hors des sentiers battus blog
   - voyage hors des sentiers battus japon
   - guide japon hors des sentiers battus
+  - japon hors des sentiers battus blog
   - clio japon hors des sentiers battus
   - blog voyage japon hors des sentiers battus
+  - que voir au japon hors des sentiers battus
+  - japon 2 semaines hors des sentiers battus
   variantes:
     itinéraire Japon: 880
-  questions:
-  - Quelles sont les choses à ne pas faire au Japon ?
-  - Quelle est la plus belle partie du Japon ?
-  - Où se situe le Japon par rapport à la France ?
-  - Quel budget prévoir pour 10 jours au Japon ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 2.66
+  score: 2.88
   focus: true
-  date_prevue: '2026-12-15'
-- cle: voyage en famille thailande
-  requete: voyage en famille en Thaïlande
-  rubrique: destinations
-  volume: 1600
-  volume_source: Keyword Surfer
-  demande: 2.6
-  faisabilite: 0.46
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - travel-price.fr
-  - voyage-royal.fr
-  - hanoivoyage.com
-  secondaires:
-  - budget voyage thailande en famille
-  variantes:
-    prix voyage Thaïlande: 720
-  questions:
-  - Est-ce qu'un français peut vivre en Thaïlande ?
-  - Combien coûte un voyage en Thaïlande ?
-  - Où est-il déconseillé d'aller en Thaïlande ?
-  - Est-ce que ça vaut le coup d'aller à Phuket ?
-  associees: []
-  statut: idee
-  slug: null
-  score: 2.45
-  date_prevue: '2026-12-18'
-- cle: endroits les plus chauds du monde
-  requete: pays les plus chauds du monde
-  rubrique: destinations
-  volume: 1900
-  volume_source: Keyword Surfer
-  demande: 3.2
-  faisabilite: 0.41
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - moz.life
-  - alternativeairlines.com
-  - in.pinterest.com
-  secondaires: []
-  variantes:
-    villes les plus chaudes du monde: 1300
-  questions:
-  - Quel est l'endroit le plus chaud du monde ?
-  - Quels sont les 10 pays les plus chauds du monde ?
-  - Quels sont les 20 pays les plus chauds du monde ?
-  - Quelles sont les villes les plus chaudes du monde ?
-  associees: []
-  statut: idee
-  slug: null
-  score: 2.32
-  date_prevue: '2026-12-25'
-- cle: road trip italie
-  requete: road trip Italie
-  rubrique: destinations
-  volume: 480
-  volume_source: Keyword Surfer
-  demande: 2.7
-  faisabilite: 0.49
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - kimaroundtheworld.nl
-  - cherifaistesvalises.com
-  - autotours.fr
-  secondaires:
-  - road trip marseille italie
-  - road trip nord italie
-  - road trip italie 1 semaine
-  - road trip italie en juillet
-  - road trip italie en octobre
-  - road trip italie 2 semaines
-  - road trip italie 15 jours
-  - road trip italie hors des sentiers battus
-  - road trip pas cher italie
-  - road trip italie 3 semaines
-  variantes:
-    road trip Italie 1 semaine: 720
-    road trip Italie 2 semaines: 720
-    road trip Italie 3 semaines: 260
-    road trip nord de l'Italie: 140
-  questions:
-  - Où aller en Italie pour 2 jours ?
-  - Quelles sont les choses à ne pas faire en Italie ?
-  - Quelle est la meilleure route pour aller en Italie ?
-  - Quel est le meilleur circuit pour visiter l'Italie ?
-  associees:
-  - Roadtrip Italië 2 weken
-  - Roadtrip Italië 14 dagen
-  - Roadtrip Italië 3 weken
-  - Roadtrip Italië route
-  - Roadtrip naar Italië
-  - Roadtrip naar Italië vanuit Nederland
-  - Roadtrip Italië 10 dagen
-  - Kosten roadtrip italie
-  statut: idee
-  slug: null
-  score: 2.23
-  date_prevue: '2026-12-29'
-- cle: endroits les plus visités en france
-  requete: sites les plus visités en France
-  rubrique: destinations
-  volume: 720
-  volume_source: Keyword Surfer
-  demande: 4.7
-  faisabilite: 0.49
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - globe-trotting.com
-  - monbeaupays.fr
-  - leventalafrancaise.com
-  secondaires:
-  - quels sont les endroits les plus visités en france
-  variantes:
-    lieux les plus visités en France: 390
-    sites touristiques les plus visités en France: 390
-  questions:
-  - Quels sont les 10 départements les plus visités en France ?
-  - Quels sont les 50 sites touristiques les plus visités en France ?
-  - Quels sont les 10 endroits à voir absolument dans sa vie ?
-  - Quelles sont les 5 villes les plus visitées en France ?
-  associees:
-  - Les 20 sites touristiques les plus visités en France
-  - Top 10 des sites touristiques les plus visités en France
-  - Quels sont les 5 sites les plus visités en France
-  - Les sites touristiques les plus visités en France 2025
-  - Les 100 monuments les plus visités en France
-  - Sites les plus visités en France hors Paris
-  - Monument le plus visité en France Mont-Saint-Michel
-  - Lieu le plus visité du monde
-  statut: idee
-  slug: null
-  score: 2.18
-  date_prevue: '2027-01-05'
+  date_prevue: '2026-12-22'
 - cle: vacances pas cher france
   requete: vacances pas cher en France
   rubrique: voyager-malin
   volume: 2900
   volume_source: Keyword Surfer
-  demande: 4.5
-  faisabilite: 0.35
+  demande: 4.3
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - voyageonsmoinschere.fr
-  - lefigaro.fr
-  - vacancesconcept.fr
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - vacances pas cher en france tout compris
-  - vacances pas cher en france aout
-  - vacances pas cher france septembre
+  - vacances pas cher septembre en france
   - vacances en famille france pas cher
   - destination vacances entre amis pas cher en france
-  - vacances en famille en france pas cher tout compris
   - vacances pas cher en france bord de mer
-  - vacances pas cher en france montagne
+  - vacances en famille en france pas cher tout compris
+  - vacances pas cher france aout
+  - vacances pas cher en france camping
   - vacances pas cher hors france
   - vacances pas cher haut de france
   variantes:
@@ -774,416 +452,411 @@ articles:
     vacances pas cher en France en septembre: 210
     vacances en famille en France pas cher: 210
     vacances pas cher en France bord de mer: 90
-  questions:
-  - Où passer les vacances d'été pas cher ?
-  - Où aller en France endroit paradisiaque ?
-  - Où puis-je trouver des séjours pas chers en dernière minute ?
-  - Où partir pour 500 euros tout compris ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 1.96
+  score: 2.8
+  date_prevue: '2026-12-29'
+- cle: voyage en famille thailande
+  requete: voyage en famille en Thaïlande
+  rubrique: destinations
+  volume: 1600
+  volume_source: Keyword Surfer
+  demande: 2.3
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires: []
+  variantes:
+    prix voyage Thaïlande: 720
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 2.66
+  date_prevue: '2027-01-01'
+- cle: road trip italie
+  requete: road trip Italie
+  rubrique: destinations
+  volume: 480
+  volume_source: Keyword Surfer
+  demande: 2.8
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - road trip marseille italie
+  - road trip nord italie
+  - road trip italie 1 semaine
+  - road trip italie en juillet
+  - road trip italie en octobre
+  - road trip italie 2 semaines
+  - road trip italie hors des sentiers battus
+  - road trip pas cher italie
+  - road trip italie 3 semaines
+  - road trip italie 10 jours
+  variantes:
+    road trip Italie 1 semaine: 720
+    road trip Italie 2 semaines: 720
+    road trip Italie 3 semaines: 260
+    road trip nord de l'Italie: 140
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 2.28
   date_prevue: '2027-01-08'
-- cle: endroits les plus beaux de france
-  requete: plus beaux endroits de France
+- cle: endroits les plus visités en france
+  requete: sites les plus visités en France
   rubrique: destinations
-  volume: 880
+  volume: 720
   volume_source: Keyword Surfer
-  demande: 4.2
-  faisabilite: 0.39
+  demande: 4.7
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - terdav.com
-  - grandangle.fr
-  - generationvoyage.fr
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
-  - les plus beaux endroits ou se baigner en france
-  - les plus beaux endroits naturels de france
-  - quels sont les endroits les plus beaux de france
-  - les plus beaux endroits nord de la france
+  - quels sont les endroits les plus visités en france
   variantes:
-    30 plus beaux endroits de France à visiter: 1000
-  questions:
-  - Quels sont les 10 plus beaux endroits de France ?
-  - Où aller en France endroit paradisiaque ?
-  - Quels sont les 10 endroits à voir absolument dans sa vie ?
-  - Quel est l'endroit le plus beau de la France ?
-  associees:
-  - Beau endroit en France avec la mer
-  - Les plus beaux coins de France pour les vacances
-  - Les plus beaux paysages naturels de France
-  - Les plus beaux endroits de France carte
-  - 100 lieux à visiter en France
-  - Les plus beaux endroits secrets de France
-  - Les 1000 plus beaux sites touristiques de France
-  - Les 20 plus beaux endroits du monde
+    lieux les plus visités en France: 390
+    sites touristiques les plus visités en France: 390
+  questions: []
+  associees: []
   statut: idee
   slug: null
-  score: 1.84
-  date_prevue: '2027-01-15'
-- cle: road trip bretagne
-  requete: road trip Bretagne
-  rubrique: destinations
-  volume: 260
-  volume_source: Keyword Surfer
-  demande: 4.0
-  faisabilite: 0.49
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - bretagne-reisen.de
-  - pinterest.com
-  - fr.pinterest.com
-  secondaires:
-  - road trip bretagne 4 jours
-  - road trip bretagne nord
-  - road trip bretagne 3 jours
-  - road trip bretagne 7 jours
-  - road trip bretagne mont saint michel
-  - road trip bretagne sud
-  - road trip bretagne 2 jours
-  - road trip bretagne avec enfant
-  - road trip van bretagne 7 jours
-  - road trip bretagne 15 jours
-  variantes:
-    road trip Bretagne 7 jours: 320
-    road trip Bretagne 15 jours: 170
-    road trip Bretagne 4 jours: 140
-    road trip Bretagne 3 jours: 110
-  questions:
-  - Quelle est la plus jolie partie de la Bretagne ?
-  - Quel est le plus beau road trip en moto ?
-  - Quel est le meilleur itinéraire pour découvrir la Bretagne en 10 jours ?
-  - Où faire un road trip en camping-car ?
-  associees:
-  - Roadtrip Bretagne camper
-  - 7-daagse rondreis Bretagne ANWB
-  - Rondreis Bretagne 10 dagen
-  - Bretagne route
-  - Rondreis bretagne 8 dagen
-  - Weer Bretagne 14 dagen
-  - Rondreis Bretagne met caravan
-  - Bretagne kaart
-  statut: idee
-  slug: null
-  score: 1.78
-  date_prevue: '2027-01-19'
+  score: 2.23
+  date_prevue: '2027-01-12'
 - cle: endroits les plus beaux du monde
   requete: plus beaux endroits du monde
   rubrique: destinations
   volume: 720
   volume_source: Keyword Surfer
-  demande: 4.8
-  faisabilite: 0.41
+  demande: 5.0
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - pinterest.com
-  - forbes.fr
-  - easyvoyage.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - quels sont les endroits les plus beaux du monde
   - les plus beaux endroits du monde pas cher
   - les plus beaux endroits naturels du monde
   variantes: {}
-  questions:
-  - Quels sont les 10 pays les plus beaux du monde ?
-  - Quels sont les plus beaux du monde ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 1.68
-  date_prevue: '2027-01-26'
+  score: 2.05
+  date_prevue: '2027-01-19'
 - cle: voyage entre amis europe
   requete: voyage entre amis
   rubrique: destinations
   volume: 260
   volume_source: Keyword Surfer
-  demande: 6.9
-  faisabilite: 0.4
+  demande: 6.7
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - fr.lastminute.com
-  - vacancesbleues-voyages.fr
-  - flightgift.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - voyage entre amis pas cher
   variantes:
     week end entre copines: 590
     vacances entre amis: 260
     voyage entre amis destination: 70
-  questions:
-  - Quelle est la meilleure destination pour partir entre amis ?
-  - Où puis-je faire un voyage pas cher entre amis ?
-  - Où partir en vacances entre amis ?
-  - Quelles sont les 10 destinations à éviter en 2026 ?
-  - Où aller en vacances avec un petit budget ?
-  - Où puis-je trouver un voyage tout inclus vraiment pas cher ?
-  - Quels sont les 10 pays à visiter absolument ?
-  associees:
-  - Destination vacances entre amis pas cher
-  - Destination vacances entre amis pas cher en france
-  - Ou partir en vacances entre amis pour faire la fête
-  - Destination vacances entre amis France
-  - Voyage entre amis film
-  - Week-end entre amis Europe
-  - Ou partir en week-end entre amis en France
-  - Idées de voyages entre amis
-  statut: idee
-  slug: null
-  score: 1.5
-  date_prevue: '2027-01-29'
-- cle: voyage en europe en famille
-  requete: voyage en europe en famille
-  rubrique: destinations
-  volume: 480
-  volume_source: Keyword Surfer
-  demande: 12.2
-  faisabilite: 0.28
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - mesconseilsvoyage.com
-  - parent-conseil.com
-  - msn.com
-  secondaires:
-  - voyage en famille pas cher
-  - voyage en famille quelle destination
-  - voyage en famille tout compris
-  - voyage en europe pas cher en famille
-  - voyage en famille hors europe
-  - meilleur voyage en famille en europe
-  - voyage en famille europe ete
-  variantes:
-    vacances en famille en europe: 320
-    voyage en europe pas cher en famille: 210
-  questions:
-  - Quel pays visiter avec un enfant de 3 ans ?
-  - Est-ce que je peux voyager avec mon enfant sans autorisation de son père ?
-  - Quelles sont les 10 villes européennes les plus agréables à visiter ?
-  - Quelle ville européenne est idéale à visiter en 3 jours ?
-  - Comment avoir les 200 € pour les vacances ?
-  - Quel est le pays idéal pour voyager avec des enfants ?
-  - Quels sont les 10 pays à visiter absolument ?
-  - Où partir cet été sans se ruiner ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 1.11
+  score: 1.87
+  date_prevue: '2027-01-29'
+- cle: vacances pas cher avril
+  requete: vacances pas cher avril
+  rubrique: voyager-malin
+  volume: null
+  volume_source: null
+  demande: 6.7
+  faisabilite: 0.5
+  saison:
+  - 4
+  - 5
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - quand partir en avril mai
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 1.51
+  date_prevue: '2027-01-26'
+- cle: road trip texas
+  requete: road trip texas
+  rubrique: destinations
+  volume: null
+  volume_source: null
+  demande: 4.6
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - road trip texas louisiane 15 jours
+  - que faire au texas road trip
+  - road trip texas 10 jours
+  - road trip texas 15 jours
+  - road trip texas louisiane 10 jours
+  - road trip texas 1 semaine
+  - road trip texas louisiane 3 semaines
+  - road trip texas 3 semaines
+  - road trip texas louisiane floride
+  - road trip texas nouveau mexique
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 1.15
+  date_prevue: '2027-02-05'
 - cle: destination pas cher europe
   requete: destination pas chère week-end Europe
   rubrique: voyager-malin
   volume: 170
   volume_source: Keyword Surfer
-  demande: 3.5
-  faisabilite: 0.41
+  demande: 3.8
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - magazine.meteocity.com
-  - fr.pinterest.com
-  - voyage-horizons.fr
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - destination pas cher en août hors europe
   - destination pas cher week end europe
   - destination pas cher en juillet europe
-  - destination hors europe pas cher
   - destination pas cher en mars europe
   - destination pas cher en juin europe
   - destination pas cher en octobre europe
   - destination pas cher en decembre europe
   variantes: {}
-  questions:
-  - Quelles sont les destinations les moins chères pour voyager hors Europe ?
-  - Où partir pour 500 euros tout compris ?
-  - Où passer 3 jours en Europe ?
-  - Où puis-je faire un voyage moins cher en Europe ?
+  questions: []
   associees: []
   statut: idee
   slug: null
-  score: 0.94
-- cle: quand visiter mont saint michel
-  requete: quand visiter mont saint michel
+  score: 1.14
+- cle: road trip autour de moi
+  requete: road trip autour de moi
   rubrique: destinations
   volume: null
   volume_source: null
-  demande: 2.8
-  faisabilite: 0.34
+  demande: 3.4
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 1
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - guiadomundo.com.br
-  - holidaycheck.de
-  - paesionline.it
-  secondaires:
-  - quand et comment visiter le mont saint michel
-  variantes: {}
-  questions:
-  - Que peut-on faire au Mont Saint-Michel ?
-  - Quel jour y a-t-il le moins de monde au Mont Saint-Michel ?
-  - Où se trouve la Baie du Mont-Saint-Michel ?
-  - Combien de temps faut-il prévoir pour visiter le Mont Saint-Michel ?
-  associees: []
-  statut: idee
-  slug: null
-  score: 0.48
-- cle: quand partir philippines
-  requete: quand partir philippines
-  rubrique: destinations
-  volume: null
-  volume_source: null
-  demande: 2.5
-  faisabilite: 0.38
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - eturia.ro
-  - arabiaweather.com
-  - climatestotravel.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires: []
   variantes: {}
-  questions:
-  - Quel budget pour 2 semaines aux Philippines ?
-  - Quel est le plus bel endroit des Philippines ?
-  - Est-ce que la vie est chère aux Philippines ?
-  - Est-il conseillé d'aller aux Philippines ?
-  associees:
-  - Филиппины погода по месяцам
-  - Vremea filipine decembrie
-  - Vremea in filipine in noiembrie
-  - Когда сезон на Филиппинах Боракай
-  - Погода на Филиппинах в феврале
-  - Погода на Филиппинах в июле
-  - Погода на Филиппинах в январе
-  - Погода Филиппины июнь
+  questions: []
+  associees: []
   statut: idee
   slug: null
-  score: 0.47
+  score: 0.85
+- cle: week end amoureux
+  requete: week end amoureux
+  rubrique: destinations
+  volume: null
+  volume_source: null
+  demande: 3.4
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - week end en amoureux pas cher
+  - escapade amoureux week end
+  - ou partir week end en amoureux
+  - week end en amoureux juillet
+  - week end en europe en amoureux
+  - week end amoureux quelle ville
+  - week end insolite en amoureux
+  - week end en amoureux quelle destination
+  - week end en amoureux septembre
+  - destination week end amoureux
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 0.85
+  date_prevue: '2027-02-09'
 - cle: voyage pas cher europe
   requete: voyage pas cher europe
   rubrique: voyager-malin
   volume: null
   volume_source: null
-  demande: 3.0
-  faisabilite: 0.28
+  demande: 3.2
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 1
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - logitravel.com
-  - lastminute.com
-  - logitravel.fr
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires:
   - voyage en europe pas cher tout inclus
   - voyage pas cher en europe tout compris
   - voyage pas cher en europe aout
   - voyage pas cher en europe juin
   variantes: {}
-  questions:
-  - Quelles sont les destinations les moins chères pour voyager hors Europe ?
-  - Où partir pour 500 euros tout compris ?
-  - Où passer 3 jours en Europe ?
-  - Où puis-je faire un voyage moins cher en Europe ?
-  associees:
-  - Voyage 500 euros tout compris pour 1
-  - Cheap holiday destinations Europe beach
-  - Voyage 500 euros tout compris pour 2 personnes
-  - Cheapest countries to visit in Europe 2026
-  - Top 10 cheapest countries to visit in Europe
-  - Voyage 200 euros tout compris
-  - Voyage 500 euros par personne
-  - Cheap Europe tour
+  questions: []
+  associees: []
   statut: idee
   slug: null
-  score: 0.38
-- cle: quand partir en avril mai
-  requete: quand partir en avril mai
+  score: 0.72
+- cle: quand visiter islande
+  requete: quand visiter islande
   rubrique: destinations
   volume: null
   volume_source: null
-  demande: 3.1
-  faisabilite: 0.22
-  saison:
-  - 4
-  - 5
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 0
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - arabiaweather.com
-  - news.travel.orange.com
-  - homeexchange.fr
+  demande: 2.8
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires: []
   variantes: {}
-  questions:
-  - Quelle saison pour le mois de mai ?
-  - Quelles sont les prévisions météo pour le mois d'avril ?
-  - Où aller au soleil fin avril début mai ?
-  - Quel est le mois du printemps ?
-  associees:
-  - Météo 5 avril 2026
-  - Météo avril 2025
-  - Météo avril 2026 Lyon
-  - Météo avril 2026 Marseille
-  - Météo avril 2026 Lille
-  - Météo 20 avril 2026
-  - Température avril 2026 Paris
-  - Météo 27 avril 2026
+  questions: []
+  associees: []
   statut: idee
   slug: null
-  score: 0.34
-- cle: endroits les plus frais en france
-  requete: endroits les plus frais en France
+  score: 0.7
+  date_prevue: '2027-02-12'
+- cle: endroits les plus beaux en france
+  requete: endroits les plus beaux en france
+  rubrique: destinations
+  volume: null
+  volume_source: null
+  demande: 2.5
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - les plus beaux endroits ou se baigner en france
+  - les plus beaux endroits naturels de france
+  - quels sont les endroits les plus beaux de france
+  - les plus beaux endroits nord de la france
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 0.62
+- cle: quand partir cap vert
+  requete: quand partir cap vert
+  rubrique: destinations
+  volume: null
+  volume_source: null
+  demande: 2.5
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires: []
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 0.62
+- cle: road trip pouilles
+  requete: road trip pouilles
+  rubrique: destinations
+  volume: null
+  volume_source: null
+  demande: 2.3
+  faisabilite: 0.5
+  saison: []
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - road trip pouilles 5 jours
+  - road trip pouilles 15 jours blog
+  - road trip pouilles 12 jours
+  - road trip pouilles 15 jours
+  - road trip rome naples pouilles
+  - road trip pouilles 3 jours
+  - road trip dans les pouilles
+  variantes: {}
+  questions: []
+  associees: []
+  statut: idee
+  slug: null
+  score: 0.57
+- cle: week end paques 2027
+  requete: week-end de Pâques 2027
   rubrique: destinations
   volume: 0
   volume_source: Keyword Surfer
-  demande: 4.0
-  faisabilite: 0.31
-  saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 1
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - parismatch.com
-  - justacote.com
-  - envie-de-vacances.fr
-  secondaires: []
-  variantes: {}
-  questions:
-  - Quelles sont les 3 villes les plus chaudes de France ?
-  - Où passer l'été au frais en France ?
-  - Quelle est la ville la plus sèche de France ?
-  - Quelles sont les 10 villes les plus froides de France ?
+  demande: 2.5
+  faisabilite: 0.5
+  saison:
+  - 4
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
+  secondaires:
+  - ou partir week end de paques
+  - week end de paques quand
+  variantes:
+    Pâques 2027: 1900
+  questions: []
   associees: []
   statut: ecarte
   slug: null
@@ -1194,237 +867,63 @@ articles:
   volume: 0
   volume_source: Keyword Surfer
   demande: 2.4
-  faisabilite: 0.35
+  faisabilite: 0.5
   saison: []
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 2
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - es.pinterest.com
-  - agoda.com
-  - youtube.com
+  tranco_median_top10: null
+  resultats_faibles_top10: null
+  officiels_top5: null
+  ai_overview: null
+  top3: []
   secondaires: []
   variantes: {}
-  questions:
-  - Quel est le prix d'un voyage organisé au Vietnam ?
-  - Est-il prudent de partir au Vietnam en ce moment ?
-  - Quelles sont les pratiques sexuelles au Vietnam ?
-  - Quel est l'endroit paradisiaque le plus connu au Vietnam ?
+  questions: []
   associees: []
   statut: ecarte
   slug: null
   score: 0.0
-- cle: week end paques 2027
-  requete: week-end de Pâques 2027
-  rubrique: destinations
-  volume: 0
-  volume_source: Keyword Surfer
-  demande: 2.3
-  faisabilite: 0.46
-  saison:
-  - 4
-  tranco_median_top10: 1120
-  resultats_faibles_top10: 3
-  officiels_top5: 0
-  ai_overview: true
-  top3:
-  - icalendrier.fr
-  - vacances-scolaires-education.fr
-  - calendrier.best
-  secondaires:
-  - ou partir week end de paques
-  - week end de paques quand
-  variantes:
-    Pâques 2027: 1900
-  questions: []
-  associees:
-  - Calendrier 2026 2027 gratuit
-  - Calendrier scolaire 2026 2027 Excel
-  - Calendrier 2026 2027 à imprimer PDF
-  - Calendrier scolaire 2026 2027 gratuit
-  - Calendrier scolaire 2026 2027 modifiable
-  - Calendrier 2026 scolaire 2027
-  - Calendrier scolaire 2026 2027 avec Numéro de semaine
-  - 2026 calendrier 2027 avec jours fériés vacances scolaires
-  statut: ecarte
-  slug: null
-  score: 0.0
-idees_paa:
-- Combien coûte un voyage en Thaïlande ?
-- Combien de temps faut-il prévoir pour visiter le Mont Saint-Michel ?
-- Comment aller en Écosse depuis la France ?
-- Comment avoir les 200 € pour les vacances ?
-- Est-ce qu'un français peut vivre en Thaïlande ?
-- Est-ce que je peux voyager avec mon enfant sans autorisation de son père ?
-- Est-ce que l'Écosse est chère ?
-- Est-ce que la vie est chère aux Philippines ?
-- Est-ce que ça vaut le coup d'aller à Phuket ?
-- Est-ce que ça vaut le coup d'aller à l'Île Maurice ?
-- Est-il conseillé d'aller aux Philippines ?
-- Est-il possible de partir au Vietnam en février ?
-- Est-il possible de visiter La Réunion en mars ?
-- Est-il prudent de partir au Vietnam en ce moment ?
-- Il fait beau à l'Île Maurice en août ?
-- Où aller au soleil fin avril début mai ?
-- Où aller en France endroit paradisiaque ?
-- Où aller en Italie pour 2 jours ?
-- Où aller en Mars en Europe où il fait chaud ?
-- Où aller en février au soleil pas loin ?
-- Où aller en vacances avec un petit budget ?
-- Où aller en Écosse pour la première fois ?
-- Où aller pas cher en Mars ?
-- Où aller pendant les vacances de février ?
-- Où aller se baigner en janvier ?
-- Où aller à la fin mars ?
-- Où est-il conseillé de voyager en janvier ?
-- Où est-il déconseillé d'aller en Thaïlande ?
-- Où faire un road trip en camping-car ?
-- Où fait-il 25 degrés en Mars ?
-- Où fait-il chaud en France en avril ?
-- Où fait-il le plus chaud en Europe en janvier ?
-- Où partir ?
-- Où partir cet été sans se ruiner ?
-- Où partir en Mars et avril au chaud ?
-- Où partir en avril pour une semaine ?
-- Où partir en janvier et février ?
-- Où partir en vacances en janvier pour avoir chaud ?
-- Où partir en vacances entre amis ?
-- Où partir en voyage avec un petit budget ?
-- Où partir fin mars en Europe ?
-- Où partir pour 500 euros tout compris ?
-- Où passer 3 jours en Europe ?
-- Où passer l'hiver au chaud sans se ruiner ?
-- Où passer l'été au frais en France ?
-- Où passer les vacances d'été pas cher ?
-- Où puis-je faire un voyage moins cher en Europe ?
-- Où puis-je faire un voyage pas cher entre amis ?
-- Où puis-je trouver des séjours pas chers en dernière minute ?
-- Où puis-je trouver un voyage tout inclus vraiment pas cher ?
-- Où puis-je trouver un week-end tout compris en Bretagne ?
-- Où puis-je trouver une carte détaillée de l'Écosse ?
-- Où se baigner en février dans le monde ?
-- Où se situe le Japon par rapport à la France ?
-- Où se trouve la Baie du Mont-Saint-Michel ?
-- Quand fait-il partir à La Réunion ?
-- Que peut-on faire au Mont Saint-Michel ?
-- Que peut-on faire en Bretagne ce week-end ?
-- Quel budget pour 15 jours au Vietnam ?
-- Quel budget pour 15 jours en Écosse ?
-- Quel budget pour 15 jours à La Réunion ?
-- Quel budget pour 2 semaines aux Philippines ?
-- Quel budget prévoir pour 10 jours au Japon ?
-- Quel budget prévoir pour 15 jours au Japon ?
-- Quel est l'endroit le plus beau de la France ?
-- Quel est l'endroit le plus chaud du monde ?
-- Quel est l'endroit paradisiaque le plus connu au Vietnam ?
-- Quel est le climat au Vietnam en avril ?
-- Quel est le meilleur circuit pour visiter l'Italie ?
-- Quel est le meilleur itinéraire pour découvrir la Bretagne en 10 jours ?
-- Quel est le mois de pluie en Thaïlande ?
-- Quel est le mois du printemps ?
-- Quel est le mois le moins cher pour aller en Thaïlande ?
-- Quel est le mois le moins cher pour aller à l'Île Maurice ?
-- Quel est le pays idéal pour voyager avec des enfants ?
-- Quel est le pays le plus chaud en février ?
-- Quel est le plus beau road trip en moto ?
-- Quel est le plus bel endroit des Philippines ?
-- Quel est le prix d'un voyage organisé au Vietnam ?
-- Quel jour y a-t-il le moins de monde au Mont Saint-Michel ?
-- Quel mois ne pas partir en Thaïlande ?
-- Quel pays où il fait chaud en janvier ?
-- Quel pays visiter avec un enfant de 3 ans ?
-- Quel temps fait-il au Japon en mai ?
-- Quel temps fait-il au Japon en octobre ?
-- Quel temps fait-il au Vietnam en septembre ?
-- Quel temps fait-il en Écosse en avril ?
-- Quel temps fait-il à l'Île Maurice en octobre ?
-- Quelle est la meilleure destination pour partir entre amis ?
-- Quelle est la meilleure route pour aller en Italie ?
-- Quelle est la meilleure saison pour partir à La Réunion ?
-- Quelle est la plus belle partie de l'Écosse ?
-- Quelle est la plus belle partie du Japon ?
-- Quelle est la plus jolie partie de la Bretagne ?
-- Quelle est la période la mieux pour aller en Thaïlande ?
-- Quelle est la saison des pluies au Japon ?
-- Quelle est la ville la plus sèche de France ?
-- Quelle saison pour le mois de mai ?
-- Quelle ville européenne est idéale à visiter en 3 jours ?
-- Quelles sont les 10 destinations à éviter en 2026 ?
-- Quelles sont les 10 villes européennes les plus agréables à visiter ?
-- Quelles sont les 10 villes les plus froides de France ?
-- Quelles sont les 3 villes les plus chaudes de France ?
-- Quelles sont les 5 villes les plus visitées en France ?
-- Quelles sont les choses à ne pas faire au Japon ?
-- Quelles sont les choses à ne pas faire en Italie ?
-- Quelles sont les dates des vacances de février ?
-- Quelles sont les destinations les moins chères pour voyager hors Europe ?
-- Quelles sont les plus belles destinations pour voyager en famille ?
-- Quelles sont les pratiques sexuelles au Vietnam ?
-- Quelles sont les prévisions météo pour le mois d'avril ?
-- Quelles sont les villes les plus chaudes du monde ?
-- Quelles sont quelques idées d'activités originales à faire en Bretagne ?
-- Quelles îles font chaud ?
-- Quels sont les 10 départements les plus visités en France ?
-- Quels sont les 10 endroits à voir absolument dans sa vie ?
-- Quels sont les 10 pays les plus beaux du monde ?
-- Quels sont les 10 pays les plus chauds du monde ?
-- Quels sont les 10 pays à visiter absolument ?
-- Quels sont les 10 plus beaux endroits de France ?
-- Quels sont les 20 pays les plus chauds du monde ?
-- Quels sont les 50 sites touristiques les plus visités en France ?
-- Quels sont les avis sur l'Écosse en décembre ?
-- Quels sont les plus beaux du monde ?
+idees_paa: []
 reserve:
 - requete: vacances pas cher octobre
-  demande: 5.5
+  demande: 6.3
   volume: null
   rubrique: voyager-malin
-- requete: vacances pas cher septembre
-  demande: 4.7
-  volume: null
-  rubrique: voyager-malin
-- requete: voyage en famille octobre
-  demande: 4.2
+- requete: ou partir novembre au soleil
+  demande: 4.1
   volume: null
   rubrique: destinations
 - requete: où partir en octobre au soleil
-  demande: 4.2
-  volume: null
-  rubrique: destinations
-- requete: vacances pas cher aout
-  demande: 4.3
-  volume: null
-  rubrique: voyager-malin
-- requete: où partir novembre
   demande: 3.8
   volume: null
   rubrique: destinations
-- requete: voyage en juin
+- requete: voyage en famille juillet
   demande: 3.7
   volume: null
   rubrique: destinations
-- requete: où partir octobre
+- requete: voyage en juin
+  demande: 3.6
+  volume: null
+  rubrique: destinations
+- requete: quand partir
+  demande: 3.6
+  volume: null
+  rubrique: destinations
+- requete: où partir novembre
   demande: 3.5
   volume: null
   rubrique: destinations
-- requete: voyage en juillet
+- requete: voyage en famille octobre
+  demande: 3.5
+  volume: null
+  rubrique: destinations
+- requete: voyage en septembre
   demande: 3.3
   volume: null
   rubrique: destinations
-- requete: vacances pas cher juillet
-  demande: 3.6
-  volume: null
-  rubrique: voyager-malin
-- requete: quand partir
+- requete: quand visiter vietnam
   demande: 3.3
   volume: null
   rubrique: destinations
-- requete: voyage en mai
-  demande: 3.2
-  volume: null
-  rubrique: destinations
-- requete: voyage en décembre
+- requete: partir en décembre au soleil
   demande: 3.2
   volume: null
   rubrique: destinations
@@ -1432,55 +931,71 @@ reserve:
   demande: 3.2
   volume: null
   rubrique: destinations
-- requete: voyage juillet en famille
+- requete: voyage en juillet
   demande: 3.2
   volume: null
   rubrique: destinations
-- requete: destination pas cher octobre
-  demande: 3.4
-  volume: null
-  rubrique: voyager-malin
-- requete: voyage août
-  demande: 3.0
+- requete: voyage en famille noel
+  demande: 3.2
   volume: null
   rubrique: destinations
-- requete: quand visiter vietnam
-  demande: 3.0
+- requete: voyage en mai
+  demande: 3.1
+  volume: null
+  rubrique: destinations
+- requete: voyage août
+  demande: 3.1
   volume: null
   rubrique: destinations
 - requete: partir en juillet
-  demande: 2.9
-  volume: null
-  rubrique: destinations
-- requete: ou partir octobre pas cher
-  demande: 3.2
-  volume: null
-  rubrique: voyager-malin
-- requete: partir en décembre au soleil
-  demande: 2.7
+  demande: 3.1
   volume: null
   rubrique: destinations
 - requete: week end en mai
-  demande: 2.7
+  demande: 3.1
   volume: null
   rubrique: destinations
-- requete: voyage entre amis
-  demande: 2.7
-  volume: null
-  rubrique: destinations
-- requete: voyage pas cher octobre
-  demande: 3.0
+- requete: vacances pas cher juillet
+  demande: 3.3
   volume: null
   rubrique: voyager-malin
-- requete: week end amoureux
+- requete: vacances pas cher septembre
+  demande: 3.3
+  volume: null
+  rubrique: voyager-malin
+- requete: voyage en décembre
+  demande: 2.9
+  volume: null
+  rubrique: destinations
+- requete: voyage en europe pas cher en famille
+  demande: 3.1
+  volume: null
+  rubrique: voyager-malin
+- requete: partir en février
   demande: 2.7
   volume: null
   rubrique: destinations
 - requete: voyage en août pas cher
-  demande: 2.9
+  demande: 3.0
   volume: null
   rubrique: voyager-malin
-- requete: voyage en novembre pas cher
+- requete: voyage entre amis
+  demande: 2.7
+  volume: null
+  rubrique: destinations
+- requete: ou partir octobre pas cher
+  demande: 3.0
+  volume: null
+  rubrique: voyager-malin
+- requete: ou partir mai
+  demande: 2.7
+  volume: null
+  rubrique: destinations
+- requete: destination pas cher decembre
+  demande: 3.0
+  volume: null
+  rubrique: voyager-malin
+- requete: vacances pas cher juin
   demande: 2.9
   volume: null
   rubrique: voyager-malin
@@ -1488,59 +1003,83 @@ reserve:
   demande: 2.6
   volume: null
   rubrique: destinations
-- requete: voyage en europe pas cher en famille
+- requete: voyage en octobre
+  demande: 2.6
+  volume: null
+  rubrique: destinations
+- requete: voyage en janvier
+  demande: 2.5
+  volume: null
+  rubrique: destinations
+- requete: voyage en décembre pas cher
   demande: 2.8
   volume: null
   rubrique: voyager-malin
-- requete: où partir au soleil au mois de novembre
+- requete: vacances pas cher noel
+  demande: 2.8
+  volume: null
+  rubrique: voyager-malin
+- requete: vacances pas cher fevrier
+  demande: 2.8
+  volume: null
+  rubrique: voyager-malin
+- requete: voyage pas cher octobre
+  demande: 2.8
+  volume: null
+  rubrique: voyager-malin
+- requete: quand partir janvier
   demande: 2.5
+  volume: null
+  rubrique: destinations
+- requete: quand partir japon
+  demande: 2.5
+  volume: null
+  rubrique: destinations
+- requete: vacances pas cher decembre
+  demande: 2.8
+  volume: null
+  rubrique: voyager-malin
+- requete: destination pas cher octobre
+  demande: 2.7
+  volume: null
+  rubrique: voyager-malin
+- requete: voyage en novembre pas cher
+  demande: 2.7
+  volume: null
+  rubrique: voyager-malin
+- requete: vacances pas cher novembre
+  demande: 2.7
+  volume: null
+  rubrique: voyager-malin
+- requete: ou partir juin
+  demande: 2.4
   volume: null
   rubrique: destinations
 - requete: quand partir fevrier
   demande: 2.4
   volume: null
   rubrique: destinations
-- requete: quand partir japon
-  demande: 2.4
+- requete: voyage en novembre
+  demande: 2.3
   volume: null
   rubrique: destinations
-- requete: vacances pas cher juin
-  demande: 2.7
+- requete: ou partir novembre europe
+  demande: 2.3
+  volume: null
+  rubrique: destinations
+- requete: vacances pas cher mai
+  demande: 2.5
   volume: null
   rubrique: voyager-malin
-- requete: voyage en septembre
-  demande: 2.4
-  volume: null
-  rubrique: destinations
-- requete: ou partir juin
-  demande: 2.4
-  volume: null
-  rubrique: destinations
-- requete: quand partir janvier
-  demande: 2.4
-  volume: null
-  rubrique: destinations
-- requete: destination octobre
+- requete: quand partir juin
   demande: 2.3
   volume: null
   rubrique: destinations
-- requete: voyage en janvier
-  demande: 2.3
+- requete: voyage en février pas cher
+  demande: 2.5
   volume: null
-  rubrique: destinations
-- requete: quand partir octobre
-  demande: 2.3
-  volume: null
-  rubrique: destinations
-- requete: voyage en famille quel pays
-  demande: 2.3
-  volume: null
-  rubrique: destinations
-- requete: quand partir seychelles
-  demande: 2.3
-  volume: null
-  rubrique: destinations
-- requete: partir en août pas cher
+  rubrique: voyager-malin
+- requete: week end pas cher
   demande: 2.5
   volume: null
   rubrique: voyager-malin
@@ -1548,42 +1087,50 @@ reserve:
   demande: 2.2
   volume: null
   rubrique: destinations
-- requete: vacances pas cher novembre
+- requete: vacances pas cher tout compris
   demande: 2.5
   volume: null
   rubrique: voyager-malin
-- requete: ou partir novembre pas cher
-  demande: 2.5
-  volume: null
-  rubrique: voyager-malin
-- requete: voyage en octobre
-  demande: 2.2
-  volume: null
-  rubrique: destinations
-- requete: ou partir novembre europe
-  demande: 2.2
-  volume: null
-  rubrique: destinations
-- requete: quand visiter islande
-  demande: 2.2
-  volume: null
-  rubrique: destinations
 - requete: voyage en famille decembre
   demande: 2.2
   volume: null
   rubrique: destinations
-- requete: voyage en décembre pas cher
+- requete: vacances en février
+  demande: 2.2
+  volume: null
+  rubrique: destinations
+- requete: week end ascension 2027
+  demande: 2.2
+  volume: null
+  rubrique: destinations
+- requete: road trip norvege
+  demande: 2.2
+  volume: null
+  rubrique: destinations
+- requete: endroits les plus chauds du monde
+  demande: 2.2
+  volume: null
+  rubrique: destinations
+- requete: voyage en mars pas cher
   demande: 2.4
   volume: null
   rubrique: voyager-malin
-- requete: vacances pas cher fevrier
+- requete: escapade autour de moi
+  demande: 2.2
+  volume: null
+  rubrique: destinations
+- requete: quand partir octobre
+  demande: 2.1
+  volume: null
+  rubrique: destinations
+- requete: week end pas cher europe
   demande: 2.4
   volume: null
   rubrique: voyager-malin
-- requete: vacances pas cher en avril
-  demande: 2.4
+- requete: quand partir maldives
+  demande: 2.1
   volume: null
-  rubrique: voyager-malin
+  rubrique: destinations
 - requete: ou partir octobre france
   demande: 2.1
   volume: null
@@ -1592,15 +1139,19 @@ reserve:
   demande: 2.1
   volume: null
   rubrique: destinations
-- requete: vacances pas cher en france tout compris
-  demande: 2.4
-  volume: null
-  rubrique: voyager-malin
-- requete: partir pas cher en septembre
+- requete: ou partir novembre pas cher
   demande: 2.3
   volume: null
   rubrique: voyager-malin
-- requete: voyage en novembre
+- requete: road trip canada
+  demande: 2.1
+  volume: null
+  rubrique: destinations
+- requete: quand visiter venise
+  demande: 2.1
+  volume: null
+  rubrique: destinations
+- requete: voyage en famille destination
   demande: 2.1
   volume: null
   rubrique: destinations
@@ -1608,11 +1159,11 @@ reserve:
   demande: 2.1
   volume: null
   rubrique: destinations
-- requete: voyage en février pas cher
-  demande: 2.3
+- requete: endroits les plus frais en france
+  demande: 2.1
   volume: null
-  rubrique: voyager-malin
-- requete: voyage en mars pas cher
+  rubrique: destinations
+- requete: partir en août pas cher
   demande: 2.3
   volume: null
   rubrique: voyager-malin
@@ -1620,35 +1171,27 @@ reserve:
   demande: 2.1
   volume: null
   rubrique: destinations
-- requete: quand partir france
+- requete: ou partir octobre europe
   demande: 2.1
   volume: null
   rubrique: destinations
-- requete: ou partir octobre europe
-  demande: 2.1
+- requete: où partir janvier
+  demande: 2.0
   volume: null
   rubrique: destinations
 - requete: vacances entre amis france
   demande: 2.0
   volume: null
   rubrique: destinations
-- requete: partir en février
+- requete: ou partir mars soleil
   demande: 2.0
   volume: null
   rubrique: destinations
-- requete: ou partir mai
-  demande: 2.0
-  volume: null
-  rubrique: destinations
-- requete: vacances en février
+- requete: ou partir ou soleil en avril
   demande: 2.0
   volume: null
   rubrique: destinations
 - requete: voyage en avril
-  demande: 2.0
-  volume: null
-  rubrique: destinations
-- requete: week end
   demande: 2.0
   volume: null
   rubrique: destinations
@@ -1661,10 +1204,6 @@ reserve:
   volume: null
   rubrique: destinations
 - requete: quand partir en mai
-  demande: 2.0
-  volume: null
-  rubrique: destinations
-- requete: quand partir en juin
   demande: 2.0
   volume: null
   rubrique: destinations
@@ -1684,6 +1223,14 @@ reserve:
   demande: 2.0
   volume: null
   rubrique: destinations
+- requete: quand partir en europe
+  demande: 2.0
+  volume: null
+  rubrique: destinations
+- requete: quand partir en france
+  demande: 2.0
+  volume: null
+  rubrique: destinations
 - requete: voyage en famille
   demande: 2.0
   volume: null
@@ -1700,43 +1247,15 @@ reserve:
   demande: 2.0
   volume: null
   rubrique: hors-des-sentiers-battus
-- requete: marseille hors des sentiers battus
-  demande: 2.0
-  volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: voyage en famille japon
+- requete: que faire texas
   demande: 2.0
   volume: null
   rubrique: destinations
-- requete: destination europe novembre
-  demande: 2.0
-  volume: null
-  rubrique: destinations
-- requete: destination pas cher aout
+- requete: voyage en janvier pas cher
   demande: 2.2
   volume: null
   rubrique: voyager-malin
-- requete: où partir janvier
-  demande: 2.0
-  volume: null
-  rubrique: destinations
-- requete: destination pas cher decembre
-  demande: 2.2
-  volume: null
-  rubrique: voyager-malin
-- requete: ou partir novembre au soleil
-  demande: 2.0
-  volume: null
-  rubrique: destinations
-- requete: vacances pas cher decembre
-  demande: 2.2
-  volume: null
-  rubrique: voyager-malin
-- requete: destination novembre
-  demande: 1.9
-  volume: null
-  rubrique: destinations
-- requete: road trip quebec
+- requete: destination janvier soleil
   demande: 1.9
   volume: null
   rubrique: destinations
@@ -1744,15 +1263,15 @@ reserve:
   demande: 1.9
   volume: null
   rubrique: destinations
+- requete: voyage en europe
+  demande: 1.9
+  volume: null
+  rubrique: destinations
 - requete: weekend en mai
   demande: 1.9
   volume: null
   rubrique: destinations
-- requete: quand partir en europe
-  demande: 1.9
-  volume: null
-  rubrique: destinations
-- requete: quand partir en europe du nord
+- requete: quand visiter rome
   demande: 1.9
   volume: null
   rubrique: destinations
@@ -1760,43 +1279,31 @@ reserve:
   demande: 1.9
   volume: null
   rubrique: destinations
+- requete: hors des sentiers battus amboise
+  demande: 1.9
+  volume: null
+  rubrique: hors-des-sentiers-battus
+- requete: itinéraire texas
+  demande: 1.9
+  volume: null
+  rubrique: destinations
 - requete: que faire new york
   demande: 1.9
   volume: null
   rubrique: destinations
-- requete: destination pas cher septembre
-  demande: 2.1
+- requete: escapade voyage
+  demande: 1.9
   volume: null
-  rubrique: voyager-malin
-- requete: voyage en janvier pas cher
-  demande: 2.1
+  rubrique: destinations
+- requete: escapade new york
+  demande: 1.9
   volume: null
-  rubrique: voyager-malin
+  rubrique: destinations
 - requete: voyage entre amis à l'étranger
   demande: 1.9
   volume: null
   rubrique: destinations
-- requete: vacances pas cher tout compris
-  demande: 2.1
-  volume: null
-  rubrique: voyager-malin
-- requete: destination janvier soleil
-  demande: 1.9
-  volume: null
-  rubrique: destinations
-- requete: endroits les plus visités au monde
-  demande: 1.9
-  volume: null
-  rubrique: destinations
-- requete: destination europe octobre
-  demande: 1.8
-  volume: null
-  rubrique: destinations
 - requete: vacances en famille quelle destination
-  demande: 1.8
-  volume: null
-  rubrique: destinations
-- requete: road trip japon
   demande: 1.8
   volume: null
   rubrique: destinations
@@ -1804,19 +1311,19 @@ reserve:
   demande: 1.8
   volume: null
   rubrique: destinations
+- requete: destination octobre soleil
+  demande: 1.8
+  volume: null
+  rubrique: destinations
+- requete: où partir octobre
+  demande: 1.8
+  volume: null
+  rubrique: destinations
 - requete: voyage quand on est seul
   demande: 1.8
   volume: null
   rubrique: destinations
-- requete: voyage en avril pas cher
-  demande: 2.0
-  volume: null
-  rubrique: voyager-malin
-- requete: voyage en mai pas cher
-  demande: 2.0
-  volume: null
-  rubrique: voyager-malin
-- requete: voyage en europe
+- requete: week end quelque part
   demande: 1.8
   volume: null
   rubrique: destinations
@@ -1829,6 +1336,10 @@ reserve:
   volume: null
   rubrique: destinations
 - requete: escapade en juillet
+  demande: 1.8
+  volume: null
+  rubrique: destinations
+- requete: week end
   demande: 1.8
   volume: null
   rubrique: destinations
@@ -1852,7 +1363,15 @@ reserve:
   demande: 1.8
   volume: null
   rubrique: destinations
-- requete: ou partir ou soleil en avril
+- requete: quand partir en europe du nord
+  demande: 1.8
+  volume: null
+  rubrique: destinations
+- requete: où partir à noël petit budget
+  demande: 2.0
+  volume: null
+  rubrique: voyager-malin
+- requete: partir en famille en août
   demande: 1.8
   volume: null
   rubrique: destinations
@@ -1876,15 +1395,7 @@ reserve:
   demande: 1.8
   volume: null
   rubrique: destinations
-- requete: que visiter seychelles
-  demande: 1.8
-  volume: null
-  rubrique: destinations
-- requete: que voir nouvelle zelande
-  demande: 1.8
-  volume: null
-  rubrique: destinations
-- requete: que voir grece
+- requete: que voir new york
   demande: 1.8
   volume: null
   rubrique: destinations
@@ -1892,19 +1403,35 @@ reserve:
   demande: 1.8
   volume: null
   rubrique: destinations
-- requete: vacances pas cher mai
+- requete: que voir nouvelle zelande
+  demande: 1.8
+  volume: null
+  rubrique: destinations
+- requete: que visiter seychelles
+  demande: 1.8
+  volume: null
+  rubrique: destinations
+- requete: que voir grece
+  demande: 1.8
+  volume: null
+  rubrique: destinations
+- requete: vacances pas cher en août
   demande: 2.0
   volume: null
   rubrique: voyager-malin
-- requete: week end ascension 2027
+- requete: quand partir seychelles
   demande: 1.8
   volume: null
   rubrique: destinations
-- requete: road trip norvege
+- requete: week end londres
   demande: 1.8
   volume: null
   rubrique: destinations
-- requete: road trip reunion
+- requete: week end en amoureux pas cher
+  demande: 2.0
+  volume: null
+  rubrique: voyager-malin
+- requete: destination novembre
   demande: 1.8
   volume: null
   rubrique: destinations
@@ -1916,35 +1443,19 @@ reserve:
   demande: 2.0
   volume: null
   rubrique: voyager-malin
-- requete: vacances pas cher noel
-  demande: 2.0
-  volume: null
-  rubrique: voyager-malin
-- requete: ou partir mars soleil
+- requete: voyage en famille en février
   demande: 1.8
   volume: null
   rubrique: destinations
-- requete: voyage pas cher tout compris
-  demande: 1.9
-  volume: null
-  rubrique: voyager-malin
-- requete: destination octobre soleil
+- requete: destination novembre soleil
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: voyage en famille pas cher à l'étranger
+- requete: partir pas cher en septembre
   demande: 1.9
   volume: null
   rubrique: voyager-malin
-- requete: week end octobre
-  demande: 1.7
-  volume: null
-  rubrique: destinations
-- requete: destination pas cher en avril
-  demande: 1.9
-  volume: null
-  rubrique: voyager-malin
-- requete: destination pas cher en novembre
+- requete: voyage en mai pas cher
   demande: 1.9
   volume: null
   rubrique: voyager-malin
@@ -1952,6 +1463,10 @@ reserve:
   demande: 1.9
   volume: null
   rubrique: voyager-malin
+- requete: endroits les plus pollués du monde
+  demande: 1.7
+  volume: null
+  rubrique: destinations
 - requete: destination pas cher en juin
   demande: 1.9
   volume: null
@@ -1968,19 +1483,35 @@ reserve:
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: week end quelque part
+- requete: week end en novembre france
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: que visiter canada
+- requete: quand partir en janvier au soleil
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: où partir quelques jours en france
+- requete: voyage antillais
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: voyage en famille destination
+- requete: voyage en france
+  demande: 1.7
+  volume: null
+  rubrique: destinations
+- requete: escapade gourmande
+  demande: 1.7
+  volume: null
+  rubrique: destinations
+- requete: endroits les plus froids de france
+  demande: 1.7
+  volume: null
+  rubrique: destinations
+- requete: quand visiter madere
+  demande: 1.7
+  volume: null
+  rubrique: destinations
+- requete: où partir quelques jours en novembre
   demande: 1.7
   volume: null
   rubrique: destinations
@@ -1988,23 +1519,23 @@ reserve:
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: road trip canada
-  demande: 1.7
-  volume: null
-  rubrique: destinations
 - requete: road trip grece
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: road trip kirghizistan
+- requete: road trip japon
+  demande: 1.7
+  volume: null
+  rubrique: destinations
+- requete: road trip reunion
+  demande: 1.7
+  volume: null
+  rubrique: destinations
+- requete: road trip quebec
   demande: 1.7
   volume: null
   rubrique: destinations
 - requete: road trip vietnam
-  demande: 1.7
-  volume: null
-  rubrique: destinations
-- requete: road trip wyoming
   demande: 1.7
   volume: null
   rubrique: destinations
@@ -2016,18 +1547,14 @@ reserve:
   demande: 1.7
   volume: null
   rubrique: destinations
+- requete: destination octobre
+  demande: 1.7
+  volume: null
+  rubrique: destinations
 - requete: destination europe
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: hors des sentiers battus musique
-  demande: 1.7
-  volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: hors des sentiers battus rome
-  demande: 1.7
-  volume: null
-  rubrique: hors-des-sentiers-battus
 - requete: hors des sentiers battus venise
   demande: 1.7
   volume: null
@@ -2040,43 +1567,51 @@ reserve:
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: que voir mont saint michel
+- requete: que faire madere
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: que voir irlande
-  demande: 1.7
+- requete: voyage pas cher tout compris
+  demande: 1.9
   volume: null
-  rubrique: destinations
+  rubrique: voyager-malin
 - requete: vacances entre amis pas cher
   demande: 1.9
   volume: null
   rubrique: voyager-malin
-- requete: voyage canada
+- requete: week end rome
   demande: 1.7
   volume: null
   rubrique: destinations
-- requete: week end pas cher europe
-  demande: 1.9
+- requete: voyage en famille canada
+  demande: 1.7
+  volume: null
+  rubrique: destinations
+- requete: endroits les plus visités au monde
+  demande: 1.6
+  volume: null
+  rubrique: destinations
+- requete: vacances pas cher en famille tout compris
+  demande: 1.8
   volume: null
   rubrique: voyager-malin
-- requete: où partir en septembre au soleil
-  demande: 1.7
-  volume: null
-  rubrique: destinations
-- requete: week end bretagne
-  demande: 1.7
-  volume: null
-  rubrique: destinations
-- requete: road trip albanie
+- requete: road trip californie
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: road trip guadeloupe 10 jours
+- requete: vacances pas cher toussaint
+  demande: 1.8
+  volume: null
+  rubrique: voyager-malin
+- requete: escapade octobre
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: road trip irlande
+- requete: road trip france
+  demande: 1.6
+  volume: null
+  rubrique: destinations
+- requete: road trip guadeloupe
   demande: 1.6
   volume: null
   rubrique: destinations
@@ -2096,7 +1631,15 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: destinations
+- requete: destination decembre
+  demande: 1.6
+  volume: null
+  rubrique: destinations
 - requete: guadeloupe hors des sentiers battus
+  demande: 1.6
+  volume: null
+  rubrique: hors-des-sentiers-battus
+- requete: quebec hors des sentiers battus
   demande: 1.6
   volume: null
   rubrique: hors-des-sentiers-battus
@@ -2104,11 +1647,15 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: hors-des-sentiers-battus
-- requete: voyage combien de syllabes
+- requete: destination pas cher en mars
   demande: 1.8
   volume: null
   rubrique: voyager-malin
-- requete: destination pas cher en mars
+- requete: voyage en avril pas cher
+  demande: 1.8
+  volume: null
+  rubrique: voyager-malin
+- requete: partir pas cher en décembre
   demande: 1.8
   volume: null
   rubrique: voyager-malin
@@ -2124,11 +1671,7 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: voyage en france
-  demande: 1.6
-  volume: null
-  rubrique: destinations
-- requete: quand partir en janvier au soleil
+- requete: quand partir en thailande avril
   demande: 1.6
   volume: null
   rubrique: destinations
@@ -2140,7 +1683,7 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: où partir en avril
+- requete: où partir en février europe
   demande: 1.6
   volume: null
   rubrique: destinations
@@ -2148,15 +1691,15 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: road trip autour de moi
+- requete: quelle destination
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: quelle destination en avril
+- requete: destination en octobre en france
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: destination soleil fevrier
+- requete: destination soleil decembre
   demande: 1.6
   volume: null
   rubrique: destinations
@@ -2168,6 +1711,14 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: destinations
+- requete: que faire new york 5 jours
+  demande: 1.6
+  volume: null
+  rubrique: destinations
+- requete: que visiter costa rica
+  demande: 1.6
+  volume: null
+  rubrique: destinations
 - requete: que visiter nouvelle zelande
   demande: 1.6
   volume: null
@@ -2176,27 +1727,19 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: que visiter costa rica
+- requete: que visiter canada
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: que faire new york 5 jours
+- requete: ou partir septembre
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: vacances pas cher toussaint
-  demande: 1.8
+- requete: vacances pas cher en france tout compris
+  demande: 1.7
   volume: null
   rubrique: voyager-malin
-- requete: escapade gourmande
-  demande: 1.6
-  volume: null
-  rubrique: destinations
-- requete: escapade octobre
-  demande: 1.6
-  volume: null
-  rubrique: destinations
-- requete: road trip france
+- requete: road trip bali
   demande: 1.6
   volume: null
   rubrique: destinations
@@ -2208,11 +1751,11 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: destinations
-- requete: grèce hors des sentiers battus
+- requete: road trip republique dominicaine
   demande: 1.6
   volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: itineraire hors des sentiers battus japon
+  rubrique: destinations
+- requete: grèce hors des sentiers battus
   demande: 1.6
   volume: null
   rubrique: hors-des-sentiers-battus
@@ -2220,11 +1763,7 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: hors-des-sentiers-battus
-- requete: voyage en famille pas cher tout compris
-  demande: 1.7
-  volume: null
-  rubrique: voyager-malin
-- requete: voyage en septembre pas cher
+- requete: voyage en famille pas cher à l'étranger
   demande: 1.7
   volume: null
   rubrique: voyager-malin
@@ -2236,11 +1775,11 @@ reserve:
   demande: 1.7
   volume: null
   rubrique: voyager-malin
-- requete: où partir quelques jours
+- requete: escapade marseille
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: road trip bretagne 4 jours
+- requete: road trip canada 2 semaines
   demande: 1.5
   volume: null
   rubrique: destinations
@@ -2248,7 +1787,7 @@ reserve:
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: road trip wyoming montana
+- requete: road trip vietnam 2 semaines
   demande: 1.5
   volume: null
   rubrique: destinations
@@ -2256,15 +1795,31 @@ reserve:
   demande: 1.7
   volume: null
   rubrique: voyager-malin
+- requete: destination pas cher en avril
+  demande: 1.7
+  volume: null
+  rubrique: voyager-malin
+- requete: destination pas cher en septembre
+  demande: 1.7
+  volume: null
+  rubrique: voyager-malin
+- requete: destination pas cher
+  demande: 1.7
+  volume: null
+  rubrique: voyager-malin
+- requete: destination soleil fevrier
+  demande: 1.5
+  volume: null
+  rubrique: destinations
 - requete: destination vacances entre amis france
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: japon hors des sentiers battus blog
+- requete: week end octobre
   demande: 1.5
   volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: week end en amoureux pas cher
+  rubrique: destinations
+- requete: voyage en famille pas cher tout compris
   demande: 1.7
   volume: null
   rubrique: voyager-malin
@@ -2272,11 +1827,23 @@ reserve:
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: week end en novembre europe
+- requete: voyage republique dominicaine
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: quand visiter venise
+- requete: quand visiter amsterdam
+  demande: 1.5
+  volume: null
+  rubrique: destinations
+- requete: quand partir decembre janvier
+  demande: 1.5
+  volume: null
+  rubrique: destinations
+- requete: où partir en avril
+  demande: 1.5
+  volume: null
+  rubrique: destinations
+- requete: où partir en novembre en france
   demande: 1.5
   volume: null
   rubrique: destinations
@@ -2284,14 +1851,14 @@ reserve:
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: road trip bretagne nord
+- requete: destination en novembre europe
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: hors des sentiers battus amboise
+- requete: destination décembre en europe
   demande: 1.5
   volume: null
-  rubrique: hors-des-sentiers-battus
+  rubrique: destinations
 - requete: que voir vietnam
   demande: 1.5
   volume: null
@@ -2300,7 +1867,7 @@ reserve:
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: où partir quand avec des enfants lonely planet
+- requete: week end europe
   demande: 1.5
   volume: null
   rubrique: destinations
@@ -2312,15 +1879,7 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: voyager-malin
-- requete: voyage en famille en février
-  demande: 1.5
-  volume: null
-  rubrique: destinations
 - requete: week end derniere minute
-  demande: 1.6
-  volume: null
-  rubrique: voyager-malin
-- requete: week end pas cher
   demande: 1.6
   volume: null
   rubrique: voyager-malin
@@ -2328,15 +1887,11 @@ reserve:
   demande: 1.6
   volume: null
   rubrique: voyager-malin
-- requete: vacances pas cher en mars
-  demande: 1.6
+- requete: quand partir reunion
+  demande: 1.5
   volume: null
-  rubrique: voyager-malin
-- requete: destination pas cher
-  demande: 1.6
-  volume: null
-  rubrique: voyager-malin
-- requete: road trip nord italie
+  rubrique: destinations
+- requete: où partir quelques jours en décembre
   demande: 1.5
   volume: null
   rubrique: destinations
@@ -2348,10 +1903,10 @@ reserve:
   demande: 1.5
   volume: null
   rubrique: destinations
-- requete: destination novembre soleil
-  demande: 1.5
+- requete: hors des sentiers battus marie decima
+  demande: 1.4
   volume: null
-  rubrique: destinations
+  rubrique: hors-des-sentiers-battus
 - requete: voyage week end pas cher
   demande: 1.6
   volume: null
@@ -2364,11 +1919,11 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip jordanie
+- requete: road trip finlande
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip namibie
+- requete: road trip sri lanka
   demande: 1.4
   volume: null
   rubrique: destinations
@@ -2380,6 +1935,14 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: hors-des-sentiers-battus
+- requete: new york hors des sentiers battus
+  demande: 1.4
+  volume: null
+  rubrique: hors-des-sentiers-battus
+- requete: vacances pas cher europe
+  demande: 1.6
+  volume: null
+  rubrique: voyager-malin
 - requete: partir en juin au soleil
   demande: 1.4
   volume: null
@@ -2392,15 +1955,7 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: week end en novembre france
-  demande: 1.4
-  volume: null
-  rubrique: destinations
-- requete: endroits les plus mystérieux du monde
-  demande: 1.4
-  volume: null
-  rubrique: destinations
-- requete: quand partir en thailande janvier
+- requete: week end en novembre europe
   demande: 1.4
   volume: null
   rubrique: destinations
@@ -2412,18 +1967,6 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: quand partir decembre janvier
-  demande: 1.4
-  volume: null
-  rubrique: destinations
-- requete: où partir en septembre en france
-  demande: 1.4
-  volume: null
-  rubrique: destinations
-- requete: où partir en novembre en france
-  demande: 1.4
-  volume: null
-  rubrique: destinations
 - requete: vacances en famille quel pays
   demande: 1.4
   volume: null
@@ -2432,15 +1975,15 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip saint malo
+- requete: voyage en famille japon
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: quelle destination
+- requete: quelle destination en avril
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: destination en octobre en france
+- requete: road trip sri lanka maldives
   demande: 1.4
   volume: null
   rubrique: destinations
@@ -2456,55 +1999,39 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: que voir irlande du nord
+- requete: road trip kazakhstan ouzbekistan
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: que voir irlande du sud
+- requete: uruguay que voir et faire
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip grece 10 jours
+- requete: road trip ecosse 7 jours
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip irlande 7 jours
+- requete: road trip nord italie
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip thailande 2 semaines
+- requete: road trip zanzibar 10 jours
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip vietnam 2 semaines
-  demande: 1.4
-  volume: null
-  rubrique: destinations
-- requete: destination soleil decembre
-  demande: 1.4
-  volume: null
-  rubrique: destinations
-- requete: ou partir juillet pas cher
+- requete: week end pas cher en france
   demande: 1.5
   volume: null
   rubrique: voyager-malin
-- requete: quand visiter cap vert
+- requete: road trip jordanie
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: où partir quelques jours en novembre
+- requete: road trip new york
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: road trip sri lanka
-  demande: 1.4
-  volume: null
-  rubrique: destinations
-- requete: vacances pas cher en france aout
-  demande: 1.5
-  volume: null
-  rubrique: voyager-malin
-- requete: vacances pas cher france septembre
+- requete: destination pas cher en novembre
   demande: 1.5
   volume: null
   rubrique: voyager-malin
@@ -2512,43 +2039,23 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: destinations
-- requete: hors des sentiers battus bali
-  demande: 1.4
-  volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: new york hors des sentiers battus
-  demande: 1.4
-  volume: null
-  rubrique: hors-des-sentiers-battus
 - requete: vacances pas cher ou aller
   demande: 1.5
   volume: null
   rubrique: voyager-malin
-- requete: week end halloween
+- requete: escapade amoureux
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: endroits les plus beaux de paris
+- requete: escapade week end
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: quand partir xian
+- requete: où partir nouvel an
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: quand partir xiamen
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: endroit les plus connu de new york
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: voyage en famille costa rica
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: road trip guadeloupe
+- requete: road trip islande 7 jours
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2556,15 +2063,19 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: où partir pas cher
-  demande: 1.5
+- requete: venise hors des sentiers battus blog
+  demande: 1.3
   volume: null
-  rubrique: voyager-malin
+  rubrique: hors-des-sentiers-battus
 - requete: ou partir octobre famille
   demande: 1.3
   volume: null
   rubrique: destinations
 - requete: voyage quand partir
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: vacances en france
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2576,6 +2087,10 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
+- requete: week end en juin
+  demande: 1.3
+  volume: null
+  rubrique: destinations
 - requete: week end 15 août
   demande: 1.3
   volume: null
@@ -2584,11 +2099,15 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: où partir en février europe
+- requete: week end en décembre europe
   demande: 1.3
   volume: null
   rubrique: destinations
 - requete: voyage famille mars 2026
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: partir en famille en juillet
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2600,7 +2119,11 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: que voir vietnam nord
+- requete: destination en octobre en europe
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: destination novembre en france
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2608,19 +2131,19 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: que visiter autour du mont saint michel
+- requete: que voir pouilles italie
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: voyage en france du pape
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: voyage egypte
   demande: 1.3
   volume: null
   rubrique: destinations
 - requete: voyage kenya
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: escapade rance et mer
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: week end thalasso bretagne
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2632,7 +2155,15 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
+- requete: quand visiter mont saint michel
+  demande: 1.3
+  volume: null
+  rubrique: destinations
 - requete: quand voyage mars
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: où partir en avril en europe
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2640,11 +2171,15 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
+- requete: hors des sentiers battus nba 2k26
+  demande: 1.3
+  volume: null
+  rubrique: hors-des-sentiers-battus
 - requete: que visiter italie
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: voyage republique dominicaine
+- requete: road trip japon 15 jours
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2652,19 +2187,23 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
+- requete: week end france
+  demande: 1.3
+  volume: null
+  rubrique: destinations
 - requete: voyage en famille juin
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: road trip costa rica
+- requete: road trip ouzbekistan
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: road trip uruguay
   demande: 1.3
   volume: null
   rubrique: destinations
 - requete: vacances hors des sentiers battus en france
-  demande: 1.3
-  volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: italie hors des sentiers battus
   demande: 1.3
   volume: null
   rubrique: hors-des-sentiers-battus
@@ -2676,31 +2215,23 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: hors-des-sentiers-battus
-- requete: vacances pas cher en europe
+- requete: ouzbekistan hors des sentiers battus
+  demande: 1.3
+  volume: null
+  rubrique: hors-des-sentiers-battus
+- requete: voyage en septembre pas cher
   demande: 1.4
   volume: null
   rubrique: voyager-malin
-- requete: voyage pape france
+- requete: quand partir xiamen
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: escapade tour du parc
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: week end pas cher en france
-  demande: 1.4
-  volume: null
-  rubrique: voyager-malin
 - requete: partir pas cher en décembre au soleil
   demande: 1.4
   volume: null
   rubrique: voyager-malin
-- requete: voyage en famille canada
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: destination pas cher en janvier
+- requete: destination pas cher en aout
   demande: 1.4
   volume: null
   rubrique: voyager-malin
@@ -2708,7 +2239,27 @@ reserve:
   demande: 1.4
   volume: null
   rubrique: voyager-malin
-- requete: escapade voyage
+- requete: week end famille
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: endroits les plus beaux de paris
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: endroit les plus connu de new york
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: endroits les plus mystérieux du monde
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: quand partir xian
+  demande: 1.3
+  volume: null
+  rubrique: destinations
+- requete: quand partir xinjiang
   demande: 1.3
   volume: null
   rubrique: destinations
@@ -2716,58 +2267,54 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: destinations
-- requete: voyage en famille vietnam
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: voyage en famille noel
-  demande: 1.3
-  volume: null
-  rubrique: destinations
-- requete: road trip canada 2 semaines
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: road trip ecosse 7 jours
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: road trip islande 7 jours
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: road trip zanzibar tanzanie
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: venise hors des sentiers battus blog
+- requete: visiter new york hors des sentiers battus
   demande: 1.2
   volume: null
   rubrique: hors-des-sentiers-battus
+- requete: partir en décembre
+  demande: 1.2
+  volume: null
+  rubrique: destinations
+- requete: voyage canada
+  demande: 1.2
+  volume: null
+  rubrique: destinations
+- requete: voyage yucatan
+  demande: 1.2
+  volume: null
+  rubrique: destinations
+- requete: escapade gourmande maison mataha
+  demande: 1.2
+  volume: null
+  rubrique: destinations
+- requete: voyage en famille en egypte
+  demande: 1.2
+  volume: null
+  rubrique: destinations
+- requete: road trip etats unis
+  demande: 1.2
+  volume: null
+  rubrique: destinations
 - requete: quels sont les endroits les plus visités en france
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: road trip irlande 10 jours
+- requete: vacances pas cher en mars
+  demande: 1.4
+  volume: null
+  rubrique: voyager-malin
+- requete: escapade france
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: road trip kyrgyzstan
+- requete: week end novembre
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: voyage en famille novembre
+- requete: road trip costa rica
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: road trip republique dominicaine
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: kirghizistan hors des.sentiers battus
-  demande: 1.2
-  volume: null
-  rubrique: hors-des-sentiers-battus
 - requete: long week end en juin
   demande: 1.2
   volume: null
@@ -2776,19 +2323,11 @@ reserve:
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: partir en famille en juillet
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: voyage en janvier au soleil
+- requete: que voir vietnam nord
   demande: 1.2
   volume: null
   rubrique: destinations
 - requete: voyage en mars au soleil
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: voyage new york
   demande: 1.2
   volume: null
   rubrique: destinations
@@ -2800,11 +2339,11 @@ reserve:
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: où partir en mars en europe
+- requete: où partir en janvier en europe
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: où partir en avril en europe
+- requete: ou partir en décembre en france
   demande: 1.2
   volume: null
   rubrique: destinations
@@ -2812,15 +2351,7 @@ reserve:
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: destination en avril
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: destination en septembre europe
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: destination novembre en france
+- requete: que voir vietnam sud
   demande: 1.2
   volume: null
   rubrique: destinations
@@ -2832,11 +2363,11 @@ reserve:
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: escapade amoureux
+- requete: voyage laponie
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: week end rome
+- requete: week end halloween
   demande: 1.2
   volume: null
   rubrique: destinations
@@ -2848,15 +2379,23 @@ reserve:
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: road trip bretagne 3 jours
+- requete: quand partir philippines
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: road trip cote ouest usa
+- requete: quand partir zanzibar
   demande: 1.2
   volume: null
   rubrique: destinations
-- requete: road trip pouilles
+- requete: ou partir noel
+  demande: 1.2
+  volume: null
+  rubrique: destinations
+- requete: voyage en famille new york
+  demande: 1.2
+  volume: null
+  rubrique: destinations
+- requete: destination vacances
   demande: 1.2
   volume: null
   rubrique: destinations
@@ -2864,31 +2403,51 @@ reserve:
   demande: 1.3
   volume: null
   rubrique: voyager-malin
-- requete: où partir septembre
-  demande: 1.2
-  volume: null
-  rubrique: destinations
-- requete: visiter new york hors des sentiers battus
-  demande: 1.2
-  volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: voyage en juillet pas cher
+- requete: partir pas cher en avril
   demande: 1.3
   volume: null
   rubrique: voyager-malin
+- requete: ou partir mars europe
+  demande: 1.2
+  volume: null
+  rubrique: destinations
 - requete: partir pas cher en juin
   demande: 1.3
   volume: null
   rubrique: voyager-malin
-- requete: partir pas cher en décembre
+- requete: partir pas cher en février
   demande: 1.3
   volume: null
   rubrique: voyager-malin
+- requete: vacances pas cher all inclusive
+  demande: 1.3
+  volume: null
+  rubrique: voyager-malin
+- requete: itineraire hors des sentiers battus japon
+  demande: 1.2
+  volume: null
+  rubrique: hors-des-sentiers-battus
 - requete: voyage quelques jours pas cher
   demande: 1.3
   volume: null
   rubrique: voyager-malin
-- requete: week end europe
+- requete: road trip ecosse 10 jours
+  demande: 1.1
+  volume: null
+  rubrique: destinations
+- requete: road trip vietnam 3 semaines
+  demande: 1.1
+  volume: null
+  rubrique: destinations
+- requete: hors des sentiers battus bali
+  demande: 1.1
+  volume: null
+  rubrique: hors-des-sentiers-battus
+- requete: destination janvier pas cher
+  demande: 1.3
+  volume: null
+  rubrique: voyager-malin
+- requete: voyage en famille novembre
   demande: 1.1
   volume: null
   rubrique: destinations
@@ -2896,11 +2455,7 @@ reserve:
   demande: 1.1
   volume: null
   rubrique: destinations
-- requete: islande hors des sentiers battus
-  demande: 1.1
-  volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: voyage gandon
+- requete: week end gourmand du chat perché
   demande: 1.1
   volume: null
   rubrique: destinations
@@ -2912,67 +2467,19 @@ reserve:
   demande: 1.1
   volume: null
   rubrique: destinations
-- requete: quand partir xinjiang
-  demande: 1.1
-  volume: null
-  rubrique: destinations
 - requete: quand partir martinique
   demande: 1.1
   volume: null
   rubrique: destinations
-- requete: quand partir zanzibar
+- requete: quand partir koh samui
   demande: 1.1
   volume: null
   rubrique: destinations
-- requete: où partir quelques jours en décembre
+- requete: idée voyage entre amis
   demande: 1.1
   volume: null
   rubrique: destinations
-- requete: où partir nouvel an
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: destination bretagne
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: week end pas cher octobre
-  demande: 1.2
-  volume: null
-  rubrique: voyager-malin
-- requete: destination vacances entre amis europe
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: road trip van france
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: thaïlande hors des sentiers battus blog
-  demande: 1.1
-  volume: null
-  rubrique: hors-des-sentiers-battus
-- requete: vacances pas cher septembre all inclusive
-  demande: 1.2
-  volume: null
-  rubrique: voyager-malin
-- requete: vacances en france
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: week end en juin
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: quand visiter rome
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: road trip angleterre
-  demande: 1.1
-  volume: null
-  rubrique: destinations
-- requete: road trip marseille monaco
+- requete: road trip cote ouest usa
   demande: 1.1
   volume: null
   rubrique: destinations
