@@ -262,6 +262,15 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 .alignleft { float: left; margin: .3em 1.5em 1em 0; }
 .alignright { float: right; margin: .3em 0 1em 1.5em; }
 .aligncenter { margin-inline: auto; }
+/* Photos flottantes dans les articles : texte à gauche et image à droite, ou l'inverse */
+.prose figure.alignleft, .prose figure.alignright { width: min(42%, 340px); margin-top: .35em; margin-bottom: 1em; }
+.prose figure.alignleft { margin-right: 1.6em; }
+.prose figure.alignright { margin-left: 1.6em; }
+.prose figure img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.prose figure.aligncenter { max-width: 100%; }
+.prose h2, .prose h3, .prose .table-wrap, .prose table, .prose .faq { clear: both; }
+.prose::after { content: ""; display: block; clear: both; }
+@media (max-width: 620px) { .prose figure.alignleft, .prose figure.alignright { float: none; width: 100%; margin: 1.6em 0; } }
 .wp-caption-text { font-size: .85rem; color: var(--muted); }
 
 /* ---------- Guide Canin : outils ---------- */
