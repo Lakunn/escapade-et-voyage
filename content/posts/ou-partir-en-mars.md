@@ -127,6 +127,8 @@ Ces règles changent : les dates ci-dessus sont celles des pages au moment de no
 
 Pour préparer le départ, voir [la carte européenne d'assurance maladie](/carte-europeenne-assurance-maladie/) pour l'Espagne, le Portugal, l'Italie, la Grèce, Malte et Chypre, et [où partir en février au soleil](/ou-partir-en-fevrier-au-soleil/) pour comparer avec le mois précédent.
 
+**À lire aussi** : [où partir en février au soleil](/ou-partir-en-fevrier-au-soleil/) et [où partir en mai](/ou-partir-en-mai/) pour les ponts de l'Ascension et de la Pentecôte.
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes

@@ -114,6 +114,8 @@ Ces règles changent : revérifiez avant de réserver.
 
 Pour préparer le départ, voir [la carte européenne d'assurance maladie](/carte-europeenne-assurance-maladie/) pour l'Espagne et le Portugal, et [le calendrier des ponts et vacances 2027](/ponts-vacances-scolaires-2027/).
 
+**À lire aussi** : [où partir en décembre au soleil](/ou-partir-en-decembre-au-soleil/) et [où partir en mars](/ou-partir-en-mars/).
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes

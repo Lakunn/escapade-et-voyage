@@ -130,6 +130,8 @@ Ces règles changent : revérifiez avant de réserver.
 
 Pour préparer le départ, voir [la carte européenne d'assurance maladie](/carte-europeenne-assurance-maladie/) pour l'Espagne, le Portugal, l'Italie, la Grèce et Malte, et [l'autorisation de sortie du territoire](/autorisation-sortie-territoire-mineur/) si vous partez avec un enfant.
 
+**À lire aussi** : [où partir en septembre](/ou-partir-en-septembre/) et [où partir en décembre au soleil](/ou-partir-en-decembre-au-soleil/).
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes

@@ -96,6 +96,8 @@ Informations vérifiées le 17 novembre 2026 sur service-public.fr.
 
 Pour un séjour au Royaume-Uni, l'enfant a aussi besoin de sa propre [autorisation de voyage ETA](/eta-royaume-uni/), et en Europe, de sa [carte européenne d'assurance maladie](/carte-europeenne-assurance-maladie/). La [liste de bagages](/outils/liste-bagages/) vous aide à ne rien oublier.
 
+**À lire aussi** : les dates des vacances scolaires et des ponts 2027 pour planifier un départ avec un enfant sont dans [notre calendrier 2027](/ponts-vacances-scolaires-2027/).
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes

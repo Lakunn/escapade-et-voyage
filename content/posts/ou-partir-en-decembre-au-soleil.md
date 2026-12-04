@@ -114,6 +114,8 @@ Ces règles changent : revérifiez avant de réserver, surtout si votre départ 
 
 Pour préparer le départ, voir [la carte européenne d'assurance maladie](/carte-europeenne-assurance-maladie/) pour l'Espagne, le Portugal et Malte, [l'autorisation de sortie du territoire](/autorisation-sortie-territoire-mineur/) si vous partez avec un enfant, et [le calendrier des ponts et vacances 2027](/ponts-vacances-scolaires-2027/) pour planifier la suite. Si votre vol est retardé, voir [l'indemnisation d'un retard d'avion](/indemnisation-retard-avion/).
 
+**À lire aussi** : [où partir en janvier au soleil](/ou-partir-en-janvier-au-soleil/) et [où partir en septembre](/ou-partir-en-septembre/).
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes

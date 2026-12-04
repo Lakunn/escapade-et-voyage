@@ -100,6 +100,8 @@ Informations vérifiées le 17 novembre 2026 sur service-public.fr.
 
 Pour préparer le reste, la [liste de bagages](/outils/liste-bagages/) vous rappelle les papiers à emporter, et le [budget voyage](/outils/budget-voyage/) vous aide à prévoir une assurance dans le coût total.
 
+**À lire aussi** : pour choisir une destination en Europe selon le mois, voir [où partir en mars](/ou-partir-en-mars/), [où partir en avril](/ou-partir-en-avril/) et [où partir en mai](/ou-partir-en-mai/).
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes

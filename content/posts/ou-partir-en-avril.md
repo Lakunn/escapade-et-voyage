@@ -119,6 +119,8 @@ Ces règles changent : revérifiez avant de réserver. Nous ne mentionnons ni EE
 
 Pour la santé en Europe, voir [la carte européenne d'assurance maladie](/carte-europeenne-assurance-maladie/).
 
+**À lire aussi** : [où partir en mars](/ou-partir-en-mars/), [où partir en mai](/ou-partir-en-mai/) et [le calendrier des vacances de printemps 2027](/ponts-vacances-scolaires-2027/).
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes

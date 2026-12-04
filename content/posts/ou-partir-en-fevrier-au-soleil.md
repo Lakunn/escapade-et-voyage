@@ -126,6 +126,8 @@ Ces règles changent : les dates ci-dessus sont celles des pages de France Diplo
 
 Pour préparer le départ, voir [la carte européenne d'assurance maladie](/carte-europeenne-assurance-maladie/) pour l'Espagne et le Portugal, et [comment voyager avec son chien en Europe](/voyager-avec-son-chien-en-europe/) si votre compagnon vient aussi.
 
+**À lire aussi** : [où partir en janvier au soleil](/ou-partir-en-janvier-au-soleil/), [où partir en mars](/ou-partir-en-mars/) et [le calendrier des ponts et vacances scolaires 2027](/ponts-vacances-scolaires-2027/).
+
 <section class="faq" markdown="1">
 
 ## Questions fréquentes
