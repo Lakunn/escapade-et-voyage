@@ -10,7 +10,7 @@ keywords_secondaires: ["destination soleil février", "où partir au chaud en f�
 cover: media/fevrier-soleil-plage-palmiers.webp
 cover_alt: "Plage bordée de palmiers sous un ciel dégagé"
 seo_title: "Où partir en février au soleil : 16 destinations comparées"
-meta_description: "16 destinations pour le soleil en février, avec la température réelle de chaque mois de février depuis 2016, les formalités à jour et le type de séjour qui convient."
+meta_description: "16 destinations pour le soleil en février : température réelle des février depuis 2016, formalités à jour et type de séjour qui convient."
 dek: "En février, le soleil se trouve à moins de cinq heures d'avion de Paris, aux Canaries ou au Maroc, mais il faut accepter 20 à 22 °C. Pour 28 °C et plus, il faut un long-courrier. Nous avons calculé la température de février depuis 2016 pour 16 destinations et relu les formalités du moment."
 essentiel:
   - "**Moins de 5 h d'avion** : Canaries, Maroc, Égypte (mer Rouge) et Madère donnent 19 à 22 °C de maximale en février. C'est agréable, pas de la baignade pour tout le monde."
