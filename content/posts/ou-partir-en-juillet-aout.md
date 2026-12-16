@@ -128,6 +128,8 @@ D'après notre calcul sur dix ans, Dubaï (41,0 °C de maximale en juillet et en
 
 Maurice (25,2 °C en juillet), Tenerife sud (25,5 °C), Madère (25,8 °C) et Agadir (26,7 °C), d'après notre calcul.
 
+Plus au nord, l'Écosse ne dépasse pas 18 °C l'après-midi en juillet à Édimbourg, mais la côte ouest y est plus pluvieuse qu'au printemps : voir notre [road trip en Écosse](/road-trip-ecosse/).
+
 ### Où partir en été sans visa ?
 
 L'Espagne, le Portugal, l'Italie, la Grèce, Malte, la Turquie, le Maroc, Dubaï, le Japon, la Thaïlande (30 jours), Maurice (moins de 3 mois) et les Antilles. L'Égypte et Zanzibar exigent un visa, d'après France Diplomatie.

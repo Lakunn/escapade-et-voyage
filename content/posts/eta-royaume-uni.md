@@ -22,7 +22,7 @@ sources:
   - "France Diplomatie, Conseils aux voyageurs, Royaume-Uni : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/royaume-uni/"
 ---
 
-Pour un week-end à Londres comme pour un road trip en Écosse, il vous faut deux choses : un **passeport** valide et une **ETA** (Electronic Travel Authorisation), l'autorisation électronique de voyage britannique. Elle concerne tous les Français depuis avril 2025, enfants et bébés compris. Elle coûte 20 £ (environ 23 €) depuis le 8 avril 2026, se demande en ligne en quelques minutes, et la réponse arrive en général en 2 à 3 jours.
+Pour un week-end à Londres comme pour un [road trip en Écosse](/road-trip-ecosse/), il vous faut deux choses : un **passeport** valide et une **ETA** (Electronic Travel Authorisation), l'autorisation électronique de voyage britannique. Elle concerne tous les Français depuis avril 2025, enfants et bébés compris. Elle coûte 20 £ (environ 23 €) depuis le 8 avril 2026, se demande en ligne en quelques minutes, et la réponse arrive en général en 2 à 3 jours.
 
 ## Ce qu'il vous faut pour entrer au Royaume-Uni
 
