@@ -32,7 +32,7 @@ Avril est le mois où l'on commence à planifier les vacances de printemps, et c
 | Un premier vrai temps de plage européen | Chypre, Séville | Plus de 23 °C ; l'eau reste fraîche, nous n'avons pas calculé sa température |
 | Du soleil sûr, du sec | Hurghada, Tenerife sud, Malte, Marrakech | Entre 0 et 39 mm de pluie en moyenne d'après nos calculs |
 | Beau temps, chaleur forte | Dubaï, Bangkok, Hô-Chi-Minh-Ville | 32 à 34 °C |
-| Culture, saison de printemps | Tokyo, Kyoto, Istanbul | 17 à 19 °C, mais pluie fréquente |
+| Culture, saison de printemps | Tokyo, Kyoto, Istanbul | 17 à 19 °C, mais pluie fréquente ; voir [quand partir au Japon](/quand-partir-au-japon/) |
 
 ## Quelle température fait-il vraiment en avril ?
 

@@ -47,7 +47,7 @@ Il s'agit de la **moyenne des températures maximales quotidiennes** de chaque m
 |---|---|---|---|
 | Marseille (comparaison) | 15,3 °C | 88 mm |  |
 | Istanbul | 16,3 °C | 85 mm | moins de 5 h |
-| Tokyo | 16,7 °C | 83 mm | plus de 9 h |
+| [Tokyo](/quand-partir-au-japon/) | 16,7 °C | 83 mm | plus de 9 h |
 | Rome | 17,2 °C | 148 mm | moins de 5 h |
 | Barcelone | 17,5 °C | 55 mm | moins de 5 h |
 | Lisbonne | 18,0 °C | 90 mm | moins de 5 h |
