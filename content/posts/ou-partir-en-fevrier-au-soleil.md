@@ -61,7 +61,7 @@ Voici les résultats de notre calcul, classés du plus frais au plus chaud. Il s
 | Guadeloupe | 28,4 °C | 45 mm | plus de 9 h |
 | Martinique | 28,4 °C | 55 mm | plus de 9 h |
 | Maurice (Port-Louis) | 29,7 °C | 163 mm | plus de 9 h |
-| Phuket (Thaïlande) | 31,5 °C | 34 mm | plus de 9 h |
+| [Phuket (Thaïlande)](/quand-partir-en-thailande/) | 31,5 °C | 34 mm | plus de 9 h |
 | Zanzibar | 32,5 °C | 41 mm | plus de 9 h |
 
 À titre de comparaison, Marseille affiche 12,9 °C. Les Canaries gagnent donc environ 8 degrés sur la Méditerranée française, à quatre heures d'avion.

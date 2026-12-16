@@ -60,7 +60,7 @@ Il s'agit de la **moyenne des températures maximales quotidiennes** de chaque m
 | Martinique | 28,1 °C | 59 mm | plus de 9 h |
 | Guadeloupe | 28,2 °C | 41 mm | plus de 9 h |
 | Maurice (Port-Louis) | 29,8 °C | 198 mm | plus de 9 h |
-| Phuket (Thaïlande) | 29,9 °C | 78 mm | plus de 9 h |
+| [Phuket (Thaïlande)](/quand-partir-en-thailande/) | 29,9 °C | 78 mm | plus de 9 h |
 | Colombo (Sri Lanka) | 30,4 °C | 104 mm | plus de 9 h |
 | Bangkok (Thaïlande) | 31,5 °C | 23 mm | plus de 9 h |
 | Zanzibar | 31,8 °C | 64 mm | plus de 9 h |
