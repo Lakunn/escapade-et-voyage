@@ -1,5 +1,5 @@
 ---
-title: "ETA Royaume-Uni : l'autorisation obligatoire pour les Français, pas à pas"
+title: "ETA Royaume-Uni : l'autorisation de voyage obligatoire pour les Français, pas à pas"
 slug: eta-royaume-uni
 status: future
 date: '2026-11-20T09:00:00'
@@ -7,7 +7,7 @@ origin: new
 categories: [preparer-son-voyage]
 keyword: "eta royaume uni"
 keywords_secondaires: ["eta uk", "autorisation de voyage royaume uni"]
-seo_title: "ETA Royaume-Uni : prix, délai, démarche pour les Français"
+seo_title: "Autorisation de voyage Royaume-Uni (ETA) : prix, délai, démarche"
 meta_description: "Depuis avril 2025, les Français ont besoin d'une ETA pour entrer au Royaume-Uni : 20 £ depuis le 8 avril 2026, valable 2 ans. Démarche, délais, pièges."
 dek: "Pour entrer au Royaume-Uni, un Français a besoin d'un passeport et d'une autorisation électronique, l'ETA, y compris pour un enfant. Elle coûte 20 £ (environ 23 €) depuis le 8 avril 2026, se demande sur l'application officielle ou sur gov.uk, et vaut 2 ans. Demandez-la au moins trois jours avant le départ."
 essentiel:
@@ -80,6 +80,18 @@ Pour le reste des préparatifs, notre [liste de bagages](/outils/liste-bagages/)
 <section class="faq" markdown="1">
 
 ## Questions fréquentes
+
+### L'ETA est-elle obligatoire pour aller à Londres ?
+
+Oui. Londres, l'Écosse, le pays de Galles et l'Irlande du Nord font partie du Royaume-Uni : un Français a besoin d'une ETA pour y entrer, même pour un week-end. Seule l'Irlande (la république, Dublin compris) n'est pas concernée.
+
+### Quel délai pour obtenir l'ETA ?
+
+La réponse arrive en général en 2 à 3 jours ouvrés, parfois en quelques minutes. Demandez-la au moins trois jours avant le départ, et plus tôt si vous partez un lundi après un week-end.
+
+### Combien coûte l'autorisation de voyage pour le Royaume-Uni ?
+
+20 £ par personne (environ 23 €) depuis le 8 avril 2026, bébés compris, sur l'application officielle « UK ETA » ou sur gov.uk. Un site qui facture davantage est un intermédiaire, pas le service officiel.
 
 ### Faut-il une ETA pour un bébé ?
 

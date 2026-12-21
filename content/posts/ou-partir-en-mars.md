@@ -1,5 +1,5 @@
 ---
-title: "Où partir en mars : 18 destinations comparées, températures et formalités"
+title: "Où partir en mars 2027 : 18 destinations comparées, températures et formalités"
 slug: ou-partir-en-mars
 status: future
 date: '2026-12-09T09:00:00'
@@ -9,7 +9,7 @@ keyword: "où partir en mars"
 keywords_secondaires: ["destination mars soleil", "où partir au chaud en mars", "voyage mars pas cher", "où partir en mars en Europe"]
 cover: media/mars-malte-valette.webp
 cover_alt: "Baie de La Valette à Malte avec des bateaux et les remparts au loin"
-seo_title: "Où partir en mars : 18 destinations, températures et visas"
+seo_title: "Où partir en mars 2027 : 18 destinations, températures et visas"
 meta_description: "Où partir en mars ? 18 destinations avec la température calculée sur dix ans, la pluie moyenne et les formalités à jour pour un Français, du Maroc au Japon."
 dek: "En mars, le soleil franc est au Maroc, en Égypte ou à Dubaï ; l'Europe du Sud reste fraîche (16 à 20 °C) ; l'Asie du Sud-Est est au plus chaud. Nous avons calculé la température réelle de chaque mois de mars depuis 2016 et relu les formalités de chaque pays."
 essentiel:
@@ -136,6 +136,14 @@ Pour préparer le départ, voir [la carte européenne d'assurance maladie](/cart
 ### Où fait-il le plus chaud en mars ?
 
 D'après notre calcul sur dix ans, Hô-Chi-Minh-Ville (34,6 °C de maximale) et Bangkok (33,5 °C) sont les plus chaudes de la liste.
+
+### Où fait-il 25 degrés en mars ?
+
+D'après notre calcul sur dix ans, Hurghada (24,4 °C de maximale moyenne), Hanoï (25,8 °C) et Marrakech (23,2 °C) tournent autour de 25 °C en mars. Dubaï est plus chaud (28,4 °C). En Europe, aucune destination de la liste n'atteint 25 °C : Tenerife sud reste à 21,2 °C.
+
+### Où aller en mars en Europe quand on veut de la chaleur ?
+
+Aux Canaries (Tenerife sud, 21,2 °C, presque sans pluie) ou à Séville (20,2 °C, mais 103 mm de pluie en moyenne). Chypre (19,4 °C) est l'option la plus sèche de notre liste en Méditerranée. Rome, Athènes et Lisbonne restent entre 16 et 17 °C : idéal pour visiter, trop frais pour la plage.
 
 ### Où partir en mars sans visa ?
 

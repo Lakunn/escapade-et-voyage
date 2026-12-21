@@ -7,8 +7,8 @@ origin: new
 categories: [preparer-son-voyage]
 keyword: "autorisation de sortie du territoire"
 keywords_secondaires: ["ast mineur", "autorisation de sortie du territoire formulaire"]
-seo_title: "Autorisation de sortie du territoire (AST) : le mode d'emploi"
-meta_description: "Votre enfant part sans vous : l'AST se remplit en ligne, sans passer en mairie, et vaut 1 an au plus. Quand elle est obligatoire, les pièces à joindre, les pièges."
+seo_title: "Autorisation de sortie du territoire (AST) : formulaire, pièces"
+meta_description: "AST : le formulaire Cerfa 15646*01 se remplit en ligne, sans passer en mairie, et vaut 1 an au plus. Quand il est obligatoire, les pièces à joindre, les pièges."
 dek: "Un mineur qui quitte la France sans l'un de ses parents doit avoir une autorisation de sortie du territoire (AST). Elle se remplit en ligne ou à la main, sans aucun déplacement, et vaut au plus un an. L'enfant voyage avec l'AST signée, sa propre carte d'identité ou son passeport, et la photocopie de la pièce d'identité du parent qui a signé."
 essentiel:
   - "Obligatoire dès qu'un **mineur résidant en France** sort du pays **sans un titulaire de l'autorité parentale** : colonie, séjour linguistique, voyage avec les grands-parents."
@@ -38,7 +38,7 @@ La règle concerne les mineurs **qui résident habituellement en France**, qu'il
 
 ## Comment la remplir
 
-1. **Remplissez le formulaire** en ligne sur service-public.fr (formulaire R46121), puis imprimez-le. Vous pouvez aussi imprimer le formulaire vierge et le remplir à la main.
+1. **Remplissez le formulaire Cerfa n° 15646*01** en ligne sur service-public.fr (page R46121, vérifiée le 21/12/2026), puis imprimez-le. C'est le seul formulaire officiel : il est gratuit, et aucun site ne doit vous le faire payer. Vous pouvez aussi imprimer le formulaire vierge et le remplir à la main.
 2. **Signez-le.** Un seul parent suffit quand l'autorité parentale est partagée ; l'accord des deux reste conseillé pour éviter les conflits.
 3. **Choisissez la durée** : un seul voyage ou une période plus longue, **un an au maximum**. Pour une famille qui confie souvent l'enfant aux grands-parents, une AST d'un an évite de la refaire à chaque départ.
 

@@ -1,5 +1,5 @@
 ---
-title: "Où partir en février au soleil : 16 destinations comparées"
+title: "Où partir en février 2027 au soleil : 16 destinations comparées"
 slug: ou-partir-en-fevrier-au-soleil
 status: future
 date: '2026-12-07T09:00:00'
@@ -9,7 +9,7 @@ keyword: "où partir en février au soleil"
 keywords_secondaires: ["destination soleil février", "où partir au chaud en février", "voyage soleil février pas cher"]
 cover: media/fevrier-soleil-plage-palmiers.webp
 cover_alt: "Plage bordée de palmiers sous un ciel dégagé"
-seo_title: "Où partir en février au soleil : 16 destinations comparées"
+seo_title: "Où partir en février 2027 au soleil : 16 destinations comparées"
 meta_description: "16 destinations pour le soleil en février : température réelle des février depuis 2016, formalités à jour et type de séjour qui convient."
 dek: "En février, le soleil se trouve à moins de cinq heures d'avion de Paris, aux Canaries ou au Maroc, mais il faut accepter 20 à 22 °C. Pour 28 °C et plus, il faut un long-courrier. Nous avons calculé la température de février depuis 2016 pour 16 destinations et relu les formalités du moment."
 essentiel:
@@ -135,6 +135,14 @@ Pour préparer le départ, voir [la carte européenne d'assurance maladie](/cart
 ### Où fait-il le plus chaud en février ?
 
 D'après notre calcul sur dix ans, Zanzibar (32,5 °C de maximale) et Phuket (31,5 °C) sont les plus chaudes de la liste.
+
+### Où fait-il 30 degrés en février ?
+
+D'après notre calcul sur 2016-2025, seules trois destinations de la liste dépassent ou frôlent 30 °C de maximale moyenne en février : Zanzibar (32,5 °C), Phuket (31,5 °C) et Maurice (29,7 °C). Toutes demandent plus de neuf heures de vol. Aux Antilles, comptez 28,4 °C.
+
+### Où aller au chaud en février en Europe ?
+
+Aux Canaries, qui sont espagnoles : Tenerife sud (21,2 °C) et Fuerteventura (20,5 °C) sont les plus chaudes et les plus sèches de notre liste en février. Madère (18,7 °C) et Málaga (17,7 °C) suivent. Ailleurs en Europe, il ne fait pas chaud en février : Marseille plafonne à 12,9 °C.
 
 ### Quelle destination soleil est la moins chère en février ?
 

@@ -39,6 +39,20 @@ Deux précisions :
 - **C'est le retard à l'arrivée qui compte**, au moment où les portes de l'avion s'ouvrent, pas l'heure de décollage. La Cour de justice de l'Union européenne a fixé le seuil d'indemnisation à trois heures à l'arrivée.
 - **L'indemnité peut être réduite de moitié** si la compagnie vous a proposé un réacheminement et que le retard à l'arrivée reste en dessous de 2, 3 ou 4 heures selon la distance.
 
+## Retard de 1 h, 2 h, 3 h, 4 h ou 5 h : ce que vous pouvez obtenir
+
+Vos droits dépendent de la durée du retard et de la distance du vol (règlement européen 261/2004). Le tableau résume ce que prévoit le texte pour un vol concerné.
+
+| Retard | Assistance (repas, boissons, appel, hôtel si nuit) | Indemnité forfaitaire | Remboursement du billet |
+|---|---|---|---|
+| Moins de 2 h | Non | Non | Non |
+| 2 h au départ | Oui pour un vol jusqu'à 1 500 km | Non | Non |
+| 3 h au départ | Oui aussi pour un vol de 1 500 à 3 500 km, et dans l'UE au-delà de 1 500 km | Oui si le retard **à l'arrivée** atteint 3 h : 250, 400 ou 600 € | Non |
+| 4 h au départ | Oui pour tous les vols | Oui (600 € au-delà de 3 500 km, avec une réduction possible de moitié entre 3 et 4 h de retard à l'arrivée) | Non |
+| 5 h ou plus | Oui | Oui, si retard d'au moins 3 h à l'arrivée | Oui, si vous renoncez à voyager |
+
+Un vol retardé de 1 heure ne donne donc droit à rien, sauf geste commercial de la compagnie. À 2 heures, l'assistance commence sur les vols courts, mais pas l'indemnité. C'est à partir de 3 heures **à l'arrivée** que la question de l'argent se pose.
+
 ## Les vols concernés
 
 | Vol | Règlement européen applicable ? |
