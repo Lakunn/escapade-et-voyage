@@ -239,3 +239,31 @@ add_action(
 	},
 	0
 );
+
+/*
+ * Lien interne vers un article programmé (ou en brouillon) : affiché en texte simple tant que la cible n'est pas
+ * publiée, pour ne pas servir de 404 aux visiteurs ni à Googlebot. Le lien réapparaît dès la publication
+ * (au plus tard à l'expiration du cache de la page qui le porte). Ajouté le 16/12/2026.
+ */
+function vr_unlink_unpublished( $html ) {
+	if ( is_admin() || false === strpos( $html, '<a ' ) ) {
+		return $html;
+	}
+	$home = preg_quote( untrailingslashit( home_url() ), '#' );
+	return preg_replace_callback(
+		'#<a\s[^>]*href=["\'](?:' . $home . ')?(/[^"\'\#?]*)["\'][^>]*>(.*?)</a>#is',
+		function ( $m ) {
+			$path = trim( $m[1], '/' );
+			if ( '' === $path || false !== strpos( $path, '/' ) ) {
+				return $m[0];
+			}
+			$post = get_page_by_path( $path, OBJECT, array( 'post', 'page' ) );
+			if ( $post && 'publish' !== $post->post_status ) {
+				return $m[2];
+			}
+			return $m[0];
+		},
+		$html
+	);
+}
+add_filter( 'the_content', 'vr_unlink_unpublished', 20 );
