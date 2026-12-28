@@ -4,9 +4,17 @@ Un sujet entre dans le plan quand au moins deux sources en parlent, ou une sourc
 
 | Sujet | Score | Sources | Signal | Type | Contenu existant | Rapport |
 | --- | --- | --- | --- | --- | --- | --- |
-| What you need to do | 7.8 | 1 | écart FR | annonce | – | [2026-12-21](2026-12-21.md) |
-| Grèves des 18 et 19 décembre 2026 : quelles perturbations pour les départs en va | 3.0 | 3 | en hausse | debat | /quand-partir-en-thailande/, /indemnisation-retard-avion/, /quand-partir-au-japon/ | [2026-12-21](2026-12-21.md) |
-| Voyages, achats, cadeaux : les bons réflexes pour les fêtes de fin d'année | 3.0 | 1 | – | annonce | – | [2026-12-21](2026-12-21.md) |
-| Passeport tunisien : deux nouvelles destinations bientôt sans visa ? - La Presse | 2.0 | 1 | en hausse | debat | /ou-partir-en-fevrier-au-soleil/, /voyager-avec-son-chien-en-europe/, /ou-partir-en-mai/ | [2026-12-21](2026-12-21.md) |
-| Voyager en Europe sans passeport : pourquoi une carte d’identité ne suffit pas t | 1.0 | 1 | en hausse | debat | /eta-royaume-uni/, /voyager-avec-son-chien-en-europe/, /road-trip-ecosse/ | [2026-12-21](2026-12-21.md) |
-| Se rendre à Amsterdam pour 19 euros : une nouvelle ligne de train lancée dans le | 1.0 | 1 | – | debat | – | [2026-12-21](2026-12-21.md) |
+| Commission reports on partner countries' compliance with visa-free travel requir | 3.9 | 1 | écart FR | etude | – | [2026-12-28](2026-12-28.md) |
+| What you need to do | 3.9 | 1 | écart FR | annonce | – | [2026-12-28](2026-12-28.md) |
+| Royaume-Uni : vers la fin du passeport à présenter aux portiques ? Ce qui change | 3.3 | 2 | en hausse | debat | /road-trip-ecosse/, /voyager-avec-son-chien-en-europe/, /eta-royaume-uni/ | [2026-12-28](2026-12-28.md) |
+| Conseils aux voyageurs - Dernières minutes et alertes - France Diplomatie | 3.0 | 1 | – | annonce | /ou-partir-en-septembre/, /ou-partir-en-octobre/, /ou-partir-en-novembre/ | [2026-12-28](2026-12-28.md) |
+| Bora Bora : une taxe de séjour en forte augmentation… seulement pour les tourist | 2.0 | 1 | – | debat | /road-trip-ecosse/, /quand-partir-au-japon/ | [2026-12-28](2026-12-28.md) |
+| Passeport camerounais : 157e mondial et dernier de la CEMAC - 237online.com | 1.3 | 1 | – | debat | – | [2026-12-28](2026-12-28.md) |
+| Grèves Ryanair et easyJet : les vols entre la France et le Portugal sous tension | 1.0 | 1 | – | debat | – | [2026-12-28](2026-12-28.md) |
+| ETIAS : date, prix et voyageurs concernés en 2027 - MisterTravel | 1.0 | 1 | – | debat | – | [2026-12-28](2026-12-28.md) |
+| Grève SNCF : de fortes perturbations prévues les 24 et 25 décembre sur cette lig | 1.0 | 1 | – | debat | /quand-partir-en-thailande/ | [2026-12-28](2026-12-28.md) |
+| Aéroports belges: des vacances de Noël menacées par un risque de grève - Virgule | 1.0 | 1 | – | debat | – | [2026-12-28](2026-12-28.md) |
+| EES en Europe : files d'attente et contrôles - KarloBag.eu | 1.0 | 1 | – | debat | /voyager-avec-son-chien-en-europe/ | [2026-12-28](2026-12-28.md) |
+| Lancement de l'ETIAS : deuxième trimestre 2027, selon la Commission européenne - | 1.0 | 1 | – | debat | /indemnisation-retard-avion/ | [2026-12-28](2026-12-28.md) |
+| EES : trois fois plus de Marocains que d’Algériens refoulés aux frontières Schen | 1.0 | 1 | – | debat | – | [2026-12-28](2026-12-28.md) |
+| Passeport tunisien : deux nouvelles destinations bientôt sans visa ? - La Presse | 1.0 | 1 | – | debat | /ou-partir-en-mai/, /ou-partir-en-fevrier-au-soleil/ | [2026-12-28](2026-12-28.md) |
