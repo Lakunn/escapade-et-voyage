@@ -109,7 +109,7 @@ Gains d'information typiques au voyage : itinéraire jour par jour avec temps de
 
 ## 5. Rédaction très humanisée
 
-Format `content/posts/<slug>.md`, front matter : `title`, `slug`, `status: draft`, `date`, `origin: new`, `categories`, `keyword` (requête principale de la carte), `keywords_secondaires` (requêtes du groupe), `dek`, `seo_title` (30 à 65 car.), `meta_description` (110 à 160 car.), `essentiel` (3 à 4 points), `sources`, `temoignages` (§ 2 bis), `cover` et `cover_alt` si photo, `budget` si relevé sur place.
+Format `content/posts/<slug>.md`, front matter : `title`, `slug`, `status: draft`, `date`, `origin: new`, `categories`, `keyword` (requête principale de la carte), `keywords_secondaires` (requêtes du groupe), `dek`, `seo_title` (30 à 65 car.), `meta_description` (110 à 160 car.), `essentiel` (3 à 4 points), `sources`, `temoignages` (§ 2 bis), `cover` et `cover_alt` (obligatoires, avec ligne dans `content/media/CREDITS.tsv` et auteur cité dans le texte sauf CC0/PDM), `budget` si relevé sur place.
 
 Voix d'Escapade et Voyage :
 

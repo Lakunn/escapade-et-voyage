@@ -24,6 +24,8 @@ sources:
 
 L'été est la période où l'on cherche la fraîcheur autant que le soleil : l'Europe du Sud et le Maroc dépassent 30 °C l'après-midi, alors que des îles comme Maurice ou Madère restent plus tempérées. Pour choisir sur des données, nous avons calculé la **température maximale moyenne d'un mois de juillet et d'un mois d'août** sur dix ans (2016 à 2025) pour 20 destinations, puis relu les pages « Entrée / séjour » de France Diplomatie. Nous ne publions pas de prix de vols, qui varient chaque jour, et nous n'avons calculé ni l'humidité, ni la température de la mer, ni les épisodes de canicule. Pour les mois voisins, voir [où partir en mai](/ou-partir-en-mai/) et [où partir en septembre](/ou-partir-en-septembre/).
 
+*Photo de couverture : nan palmero, CC BY 2.0 ([source](https://www.flickr.com/photos/97402086@N00/51364913872)).*
+
 ## Quelle destination choisir selon votre envie ?
 
 | Votre priorité | Destinations à regarder | Pourquoi |

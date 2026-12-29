@@ -35,6 +35,8 @@ temoignages:
 
 Pour un premier voyage à Tokyo et Kyoto, partez **de la mi-avril à la mi-mai, ou en novembre**. Ce sont les deux périodes où il fait doux sans chaleur humide et où la pluie reste raisonnable. Les guides citent volontiers octobre ; nos calculs sur dix ans le placent derrière novembre, parce que les pluies d'automne et les typhons y tombent encore.
 
+*Photo de couverture : xiquinhosilva, CC BY 2.0 ([source](https://www.flickr.com/photos/7138083@N04/54172243294)).*
+
 ## Quel est le meilleur mois pour aller au Japon ?
 
 **Novembre**, de peu devant la seconde moitié d'avril et le mois de mai. Nous avons calculé, pour chaque jour de 2016 à 2025, la température de l'après-midi, la pluie et l'humidité à Tokyo et à Kyoto, puis fait la moyenne par mois.

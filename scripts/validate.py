@@ -19,6 +19,47 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT, URLS_FILE, all_docs, die, doc_path, load_config, warn  # noqa: E402
 
 REQUIRED = ["title", "slug"]
+# Articles datés à partir de ce jour : image de couverture obligatoire (erreur). Avant : simple avertissement.
+IMAGE_RULE_SINCE = "2027-01-09"
+
+
+def check_covers(docs: list) -> int:
+    """Image de couverture (BlogPosting « image »), texte alternatif, licence connue et auteur crédité."""
+    credits_file = ROOT / "content" / "media" / "CREDITS.tsv"
+    credits = {}
+    if credits_file.exists():
+        for line in credits_file.read_text(encoding="utf-8").splitlines()[1:]:
+            cols = line.split("\t")
+            if len(cols) >= 4:
+                credits[cols[0]] = (cols[2], cols[3])
+    errors = 0
+    for d in docs:
+        if d.kind != "post" or d.meta.get("origin") != "new":
+            continue
+        problems = []
+        cover = str(d.meta.get("cover") or "")
+        if not cover:
+            problems.append("pas d'image de couverture (champ `cover`)")
+        else:
+            if not (ROOT / "content" / cover).exists():
+                problems.append(f"image {cover} introuvable")
+            if not d.meta.get("cover_alt"):
+                problems.append("pas de texte alternatif (champ `cover_alt`)")
+            name = Path(cover).name
+            if name not in credits:
+                problems.append(f"{name} absente de content/media/CREDITS.tsv")
+            else:
+                author, licence = credits[name]
+                if not licence.upper().startswith(("CC0", "PDM")) and author.lower() not in d.body.lower():
+                    problems.append(f"auteur de la photo de couverture non crédité dans le texte ({author}, {licence})")
+        strict = str(d.meta.get("date") or "")[:10] >= IMAGE_RULE_SINCE
+        for p in problems:
+            if strict:
+                print(f"✗ {d.path.name} : {p}")
+                errors += 1
+            else:
+                warn(f"{d.path.name} : {p}")
+    return errors
 
 
 def build_site_json(cfg: dict) -> None:
@@ -196,6 +237,7 @@ def main() -> None:
 
     errors += check_pagination(cfg, docs)
     errors += check_links(cfg, docs)
+    errors += check_covers(docs)
 
     if URLS_FILE.exists():
         with URLS_FILE.open(encoding="utf-8") as f:

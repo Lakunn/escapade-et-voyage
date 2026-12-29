@@ -12,6 +12,7 @@ import argparse
 import time
 import csv
 import os
+import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -116,7 +117,10 @@ def main() -> None:
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(report + "\n")
-    sys.exit(1 if ko else 0)
+    # Données structurées : même passage, après chaque déploiement et chaque lundi.
+    sys.stdout.flush()
+    schema = subprocess.run([sys.executable, str(Path(__file__).parent / "check_schema.py"), "--base", base])
+    sys.exit(1 if ko or schema.returncode else 0)
 
 
 if __name__ == "__main__":

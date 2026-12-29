@@ -22,6 +22,12 @@ Les sujets viennent de la carte des mots-clés (`config/keywords.yml`, calendrie
 
 Suivre le skill **`escapade-contenu`** (données SERP et UGC par mot-clé, fact-checking, brief SEO sémantique, rédaction humanisée, maillage) et sa grille `algoproof.md` (`.claude/skills/escapade-contenu/`).
 
+## Données structurées
+
+- Le JSON-LD est généré par le thème (`theme/escapade/inc/schema.php`) : texte sans balises ni entités (`vr_schema_text`), ne pas ajouter de JSON-LD dans les contenus.
+- Chaque article a `cover`, `cover_alt` et une ligne dans `content/media/CREDITS.tsv` ; sauf CC0/PDM, l'auteur de la photo est cité dans le texte (avant le premier `##`, jamais dans la FAQ). `validate.py` le bloque pour les articles datés à partir du 09/01/2027.
+- `scripts/check_schema.py` contrôle le site en ligne après chaque déploiement et chaque lundi.
+
 ## Avant de pousser
 
 - `python scripts/validate.py` sans erreur.
