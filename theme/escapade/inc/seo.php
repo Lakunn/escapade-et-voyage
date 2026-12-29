@@ -127,7 +127,7 @@ add_filter(
 add_filter(
 	'wp_robots',
 	function ( $robots ) {
-		if ( is_search() || is_404() || ( is_singular() && get_post_meta( get_queried_object_id(), 'vr_noindex', true ) ) ) {
+		if ( is_search() || is_404() || is_author() || ( is_singular() && get_post_meta( get_queried_object_id(), 'vr_noindex', true ) ) ) {
 			$robots['noindex'] = true;
 			$robots['follow']  = true;
 			unset( $robots['max-image-preview'] );
@@ -182,6 +182,16 @@ add_action(
 		echo "<meta name=\"twitter:card\" content=\"summary_large_image\">\n";
 	},
 	1
+);
+
+/** La page auteur (compte technique) n'a rien à indexer : hors sitemap, et noindex ci-dessus. */
+add_filter(
+	'wp_sitemaps_add_provider',
+	function ( $provider, $name ) {
+		return 'users' === $name ? false : $provider;
+	},
+	10,
+	2
 );
 
 /** Les contenus dont la canonical pointe ailleurs sortent du sitemap. */
