@@ -52,7 +52,7 @@ def check_covers(docs: list) -> int:
                 author, licence = credits[name]
                 if not licence.upper().startswith(("CC0", "PDM")) and author.lower() not in d.body.lower():
                     problems.append(f"auteur de la photo de couverture non crédité dans le texte ({author}, {licence})")
-        strict = str(d.meta.get("date") or "")[:10] >= IMAGE_RULE_SINCE
+        strict = str(d.meta.get("date") or "")[:10] >= IMAGE_RULE_SINCE and d.meta.get("status") != "draft"
         for p in problems:
             if strict:
                 print(f"✗ {d.path.name} : {p}")
