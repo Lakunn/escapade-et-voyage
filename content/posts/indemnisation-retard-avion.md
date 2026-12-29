@@ -26,6 +26,8 @@ sources:
 
 Un vol qui arrive à destination avec **trois heures de retard ou plus** vous donne droit, en principe, à une indemnité forfaitaire de 250, 400 ou 600 € par passager, fixée par le règlement européen n° 261/2004. Ce montant ne dépend pas du prix du billet : un aller à 30 € peut rapporter 250 €. La démarche est gratuite et se fait par écrit auprès de la compagnie. Les sites qui s'en chargent pour vous gardent en général une part de l'indemnité.
 
+*Photo de couverture : Ashim D’Silva, CC0 1.0 ([source](https://stocksnap.io/photo/airport-people-55EAC841F9)).*
+
 ## Combien vous pouvez toucher
 
 | Distance du vol | Indemnité | Exemples au départ de Paris |

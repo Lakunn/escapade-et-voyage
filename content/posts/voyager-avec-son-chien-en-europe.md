@@ -23,6 +23,8 @@ sources:
 
 Pour passer une frontière européenne avec votre chien, votre chat ou votre furet, il faut que l'animal soit **identifié par une puce**, qu'il ait un **passeport européen** délivré par un vétérinaire et qu'il soit **vacciné contre la rage** depuis au moins 21 jours. Rien d'autre pour la plupart des pays de l'Union européenne. Le piège est le calendrier : un chiot ne peut pas être vacciné avant 12 semaines, et le vaccin ne compte qu'au bout de trois semaines.
 
+*Photo de couverture : National Park Service, CC BY 2.0 ([source](https://www.flickr.com/photos/42600860@N02/53706671532)).*
+
 ## Les trois papiers obligatoires
 
 | Obligation | Ce qu'il faut savoir |
