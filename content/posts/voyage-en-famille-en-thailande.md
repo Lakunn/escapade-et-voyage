@@ -1,10 +1,12 @@
 ---
 title: "Voyage en famille en Thaïlande : santé, saison et formalités"
 slug: voyage-en-famille-en-thailande
-status: draft
+status: future
 date: '2027-01-22T09:00:00'
 origin: new
 categories: [destinations]
+cover: media/thailande-krabi-railay-plage.webp
+cover_alt: "Plage de Railay et sa falaise calcaire, province de Krabi, en Thaïlande"
 keyword: "voyage en famille en Thaïlande"
 keywords_secondaires: ["Thaïlande avec enfants", "vaccins Thaïlande enfant", "partir en Thaïlande avec un bébé"]
 seo_title: "Voyage en famille en Thaïlande avec enfants : le guide"
@@ -23,6 +25,8 @@ temoignages:
 ---
 
 Avec des enfants, la réussite tient moins au programme qu'au **rythme**. Prévoyez peu d'étapes, des après-midi libres et un hébergement avec de l'ombre.
+
+*Photo de couverture : la plage de Railay, à Krabi, par Karelj, CC BY 4.0 ([source](https://commons.wikimedia.org/wiki/File:Railay_beach,_Krabi_province,_Thailand_2018_3.jpg)).*
 
 ## Quand partir avec des enfants ?
 

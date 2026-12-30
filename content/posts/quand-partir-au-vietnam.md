@@ -1,10 +1,12 @@
 ---
 title: "Quand partir au Vietnam : nord, centre et sud mois par mois"
 slug: quand-partir-au-vietnam
-status: draft
+status: future
 date: '2027-01-15T09:00:00'
 origin: new
 categories: [destinations]
+cover: media/vietnam-ha-giang-rizieres.webp
+cover_alt: "Rizières en terrasses dorées autour d'un village de la province de Hà Giang, au nord du Vietnam"
 keyword: "quand partir au Vietnam"
 keywords_secondaires: ["meilleure période Vietnam", "météo Vietnam par mois", "quand partir au Vietnam du Nord"]
 seo_title: "Quand partir au Vietnam : la météo région par région"
@@ -23,6 +25,8 @@ temoignages:
 ---
 
 Pour un premier voyage du nord au sud, partez **en mars ou en avril**. Si vous ne visitez qu'une région, le bon mois change.
+
+*Photo de couverture : la province de Hà Giang fin septembre, par minhphuc_99kdd, domaine public ([source](https://commons.wikimedia.org/wiki/File:Rice_terraces_in_Ha_Giang,_Vietnam_-_2012_-_128_%2810061901123%29.jpg)).*
 
 ## Quelle est la meilleure période, région par région ?
 
